@@ -1,0 +1,4303 @@
+{
+  "sum-two-numbers": [
+    {
+      "input": "3 5\n",
+      "expected_output": "8\n",
+      "is_sample": true
+    },
+    {
+      "input": "-10 4\n",
+      "expected_output": "-6\n",
+      "is_sample": true
+    },
+    {
+      "input": "0 0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "-1 -1\n",
+      "expected_output": "-2\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 0\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 -1\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000000000 1000000000\n",
+      "expected_output": "2000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "-1000000000 -1000000000\n",
+      "expected_output": "-2000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000000000 -1000000000\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "-1000000000 1000000000\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "999999999 1\n",
+      "expected_output": "1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "500000000 500000000\n",
+      "expected_output": "1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "123456 654321\n",
+      "expected_output": "777777\n",
+      "is_sample": false
+    },
+    {
+      "input": "7 -7\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "-999999999 -1\n",
+      "expected_output": "-1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "42 0\n",
+      "expected_output": "42\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 42\n",
+      "expected_output": "42\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 -1000000000\n",
+      "expected_output": "-999999999\n",
+      "is_sample": false
+    },
+    {
+      "input": "-500 500\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "999999998 999999999\n",
+      "expected_output": "1999999997\n",
+      "is_sample": false
+    }
+  ],
+  "reverse-string": [
+    {
+      "input": "hello\n",
+      "expected_output": "olleh\n",
+      "is_sample": true
+    },
+    {
+      "input": "a\n",
+      "expected_output": "a\n",
+      "is_sample": true
+    },
+    {
+      "input": "racecar\n",
+      "expected_output": "racecar\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcdefg\n",
+      "expected_output": "gfedcba\n",
+      "is_sample": false
+    },
+    {
+      "input": "ab\n",
+      "expected_output": "ba\n",
+      "is_sample": false
+    },
+    {
+      "input": "ba\n",
+      "expected_output": "ab\n",
+      "is_sample": false
+    },
+    {
+      "input": "x\n",
+      "expected_output": "x\n",
+      "is_sample": false
+    },
+    {
+      "input": "!@#$%\n",
+      "expected_output": "%$#@!\n",
+      "is_sample": false
+    },
+    {
+      "input": "12345\n",
+      "expected_output": "54321\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcabc\n",
+      "expected_output": "cbacba\n",
+      "is_sample": false
+    },
+    {
+      "input": "Hello World\n",
+      "expected_output": "dlroW olleH\n",
+      "is_sample": false
+    },
+    {
+      "input": "   spaces   \n",
+      "expected_output": "   secaps   \n",
+      "is_sample": false
+    },
+    {
+      "input": "aA\n",
+      "expected_output": "Aa\n",
+      "is_sample": false
+    },
+    {
+      "input": "The quick brown fox\n",
+      "expected_output": "xof nworb kciuq ehT\n",
+      "is_sample": false
+    },
+    {
+      "input": "zyxwvutsrqponmlkjihgfedcba\n",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz\n",
+      "is_sample": false
+    },
+    {
+      "input": "a b\n",
+      "expected_output": "b a\n",
+      "is_sample": false
+    },
+    {
+      "input": "madam\n",
+      "expected_output": "madam\n",
+      "is_sample": false
+    },
+    {
+      "input": "Aa\n",
+      "expected_output": "aA\n",
+      "is_sample": false
+    },
+    {
+      "input": "noon\n",
+      "expected_output": "noon\n",
+      "is_sample": false
+    },
+    {
+      "input": "first second third\n",
+      "expected_output": "driht dnoces tsrif\n",
+      "is_sample": false
+    },
+    {
+      "input": "0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "- -\n",
+      "expected_output": "- -\n",
+      "is_sample": false
+    }
+  ],
+  "fizzbuzz": [
+    {
+      "input": "5\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\n",
+      "is_sample": true
+    },
+    {
+      "input": "15\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n",
+      "expected_output": "1\n2\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n",
+      "expected_output": "1\n2\nFizz\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n",
+      "expected_output": "1\n2\nFizz\n4\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n",
+      "is_sample": false
+    },
+    {
+      "input": "9\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n",
+      "is_sample": false
+    },
+    {
+      "input": "14\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\n",
+      "is_sample": false
+    },
+    {
+      "input": "16\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n",
+      "is_sample": false
+    },
+    {
+      "input": "25\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n",
+      "is_sample": false
+    },
+    {
+      "input": "30\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz\n",
+      "is_sample": false
+    },
+    {
+      "input": "45\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzz\nFizz\n37\n38\nFizz\nBuzz\n41\nFizz\n43\n44\nFizzBuzz\n",
+      "is_sample": false
+    },
+    {
+      "input": "50\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzz\nFizz\n37\n38\nFizz\nBuzz\n41\nFizz\n43\n44\nFizzBuzz\n46\n47\nFizz\n49\nBuzz\n",
+      "is_sample": false
+    },
+    {
+      "input": "60\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzz\nFizz\n37\n38\nFizz\nBuzz\n41\nFizz\n43\n44\nFizzBuzz\n46\n47\nFizz\n49\nBuzz\nFizz\n52\n53\nFizz\nBuzz\n56\nFizz\n58\n59\nFizzBuzz\n",
+      "is_sample": false
+    },
+    {
+      "input": "75\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzz\nFizz\n37\n38\nFizz\nBuzz\n41\nFizz\n43\n44\nFizzBuzz\n46\n47\nFizz\n49\nBuzz\nFizz\n52\n53\nFizz\nBuzz\n56\nFizz\n58\n59\nFizzBuzz\n61\n62\nFizz\n64\nBuzz\nFizz\n67\n68\nFizz\nBuzz\n71\nFizz\n73\n74\nFizzBuzz\n",
+      "is_sample": false
+    },
+    {
+      "input": "90\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzz\nFizz\n37\n38\nFizz\nBuzz\n41\nFizz\n43\n44\nFizzBuzz\n46\n47\nFizz\n49\nBuzz\nFizz\n52\n53\nFizz\nBuzz\n56\nFizz\n58\n59\nFizzBuzz\n61\n62\nFizz\n64\nBuzz\nFizz\n67\n68\nFizz\nBuzz\n71\nFizz\n73\n74\nFizzBuzz\n76\n77\nFizz\n79\nBuzz\nFizz\n82\n83\nFizz\nBuzz\n86\nFizz\n88\n89\nFizzBuzz\n",
+      "is_sample": false
+    },
+    {
+      "input": "99\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzz\nFizz\n37\n38\nFizz\nBuzz\n41\nFizz\n43\n44\nFizzBuzz\n46\n47\nFizz\n49\nBuzz\nFizz\n52\n53\nFizz\nBuzz\n56\nFizz\n58\n59\nFizzBuzz\n61\n62\nFizz\n64\nBuzz\nFizz\n67\n68\nFizz\nBuzz\n71\nFizz\n73\n74\nFizzBuzz\n76\n77\nFizz\n79\nBuzz\nFizz\n82\n83\nFizz\nBuzz\n86\nFizz\n88\n89\nFizzBuzz\n91\n92\nFizz\n94\nBuzz\nFizz\n97\n98\nFizz\n",
+      "is_sample": false
+    },
+    {
+      "input": "100\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzz\nFizz\n37\n38\nFizz\nBuzz\n41\nFizz\n43\n44\nFizzBuzz\n46\n47\nFizz\n49\nBuzz\nFizz\n52\n53\nFizz\nBuzz\n56\nFizz\n58\n59\nFizzBuzz\n61\n62\nFizz\n64\nBuzz\nFizz\n67\n68\nFizz\nBuzz\n71\nFizz\n73\n74\nFizzBuzz\n76\n77\nFizz\n79\nBuzz\nFizz\n82\n83\nFizz\nBuzz\n86\nFizz\n88\n89\nFizzBuzz\n91\n92\nFizz\n94\nBuzz\nFizz\n97\n98\nFizz\nBuzz\n",
+      "is_sample": false
+    },
+    {
+      "input": "12\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n",
+      "is_sample": false
+    },
+    {
+      "input": "20\n",
+      "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\n",
+      "is_sample": false
+    }
+  ],
+  "two-sum-indices": [
+    {
+      "input": "4 9\n2 7 11 15\n",
+      "expected_output": "1 2\n",
+      "is_sample": true
+    },
+    {
+      "input": "3 6\n3 2 4\n",
+      "expected_output": "2 3\n",
+      "is_sample": true
+    },
+    {
+      "input": "2 6\n3 3\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 0\n-1 -2 -3 1 2\n",
+      "expected_output": "1 4\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 -5\n-2 -3\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 100\n50 50 1 2 3 4\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 -1\n-4 3 2 -5\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 10\n1 9 2 8 3\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 0\n-7 7 1\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2000000000\n1000000000 1000000000\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 -2000000000\n-1000000000 -1000000000\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 7\n1 2 3 4 5\n",
+      "expected_output": "3 4\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 9\n1 2 3 4 5\n",
+      "expected_output": "4 5\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 3\n1 2 3 4 5\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 19\n10 9 8 7 6 5 4 3 2 1\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 0\n5 -5 3 -3\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 11\n1 2 3 4 5 6\n",
+      "expected_output": "5 6\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 5\n1 2 4\n",
+      "expected_output": "1 3\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 0\n0 0\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 8\n1 3 5 7\n",
+      "expected_output": "2 3\n",
+      "is_sample": false
+    },
+    {
+      "input": "7 15\n10 1 2 3 4 5 6\n",
+      "expected_output": "1 6\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 -4\n-2 -2 -1 -3 -5\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    }
+  ],
+  "palindrome-check": [
+    {
+      "input": "racecar\n",
+      "expected_output": "YES\n",
+      "is_sample": true
+    },
+    {
+      "input": "hello\n",
+      "expected_output": "NO\n",
+      "is_sample": true
+    },
+    {
+      "input": "a\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abba\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "Aba\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "aa\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "ab\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "madam\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "noon\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcba\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abca\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "level\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "deified\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abc\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "aab\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "aba\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "ba\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "xyzzyx\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "world\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "rotator\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcde\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "tacocat\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    }
+  ],
+  "max-in-array": [
+    {
+      "input": "5\n3 1 4 1 5\n",
+      "expected_output": "5\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n-7\n",
+      "expected_output": "-7\n",
+      "is_sample": true
+    },
+    {
+      "input": "3\n-1 -2 -3\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1000000000 -1000000000 0 999999999\n",
+      "expected_output": "1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n1000000000\n",
+      "expected_output": "1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-1000000000\n",
+      "expected_output": "-1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 2\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n2 1\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n5 5 5 5 5\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n-1 -2 -3 -4 -5 -6\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n-6 -5 -4 -3 -2 -1\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n0 0 0 0 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n1 0 0 0 0\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n7 3 9 2 8 4 6\n",
+      "expected_output": "9\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1000000000 1000000000 1000000000\n",
+      "expected_output": "1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n-1 1 -1 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n10 9 8 7 6 5 4 3 2 1\n",
+      "expected_output": "10\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n1 2 3 4 5 6 7 8 9 10\n",
+      "expected_output": "10\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n-999999999 999999999 0\n",
+      "expected_output": "999999999\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-1 -2\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n4 4 4 5 4 4 4 4\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    }
+  ],
+  "count-vowels": [
+    {
+      "input": "programming\n",
+      "expected_output": "3\n",
+      "is_sample": true
+    },
+    {
+      "input": "xyz\n",
+      "expected_output": "0\n",
+      "is_sample": true
+    },
+    {
+      "input": "aeiou\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "AEIOU\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "a\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "b\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "hello\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "world\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "queue\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "rhythm\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "sequoia\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "banana\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "encyclopedia\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "bcdfg\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "aaaaa\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "ooo\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcdefghijklmnop\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "zzz\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "io\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "ui\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "you\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    }
+  ],
+  "gcd-two": [
+    {
+      "input": "12 18\n",
+      "expected_output": "6\n",
+      "is_sample": true
+    },
+    {
+      "input": "0 7\n",
+      "expected_output": "7\n",
+      "is_sample": true
+    },
+    {
+      "input": "0 0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000000000000000000 2\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "17 13\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 4\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 2\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "100 25\n",
+      "expected_output": "25\n",
+      "is_sample": false
+    },
+    {
+      "input": "25 100\n",
+      "expected_output": "25\n",
+      "is_sample": false
+    },
+    {
+      "input": "7 0\n",
+      "expected_output": "7\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 0\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "9 6\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 9\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000000000000000000 1000000000000000000\n",
+      "expected_output": "1000000000000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "999999999999999999 3\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "1024 512\n",
+      "expected_output": "512\n",
+      "is_sample": false
+    },
+    {
+      "input": "360 48\n",
+      "expected_output": "24\n",
+      "is_sample": false
+    },
+    {
+      "input": "21 14\n",
+      "expected_output": "7\n",
+      "is_sample": false
+    },
+    {
+      "input": "14 21\n",
+      "expected_output": "7\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000000007 1000000009\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    }
+  ],
+  "fibonacci-nth": [
+    {
+      "input": "10\n",
+      "expected_output": "55\n",
+      "is_sample": true
+    },
+    {
+      "input": "0\n",
+      "expected_output": "0\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n",
+      "expected_output": "8\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n",
+      "expected_output": "13\n",
+      "is_sample": false
+    },
+    {
+      "input": "30\n",
+      "expected_output": "832040\n",
+      "is_sample": false
+    },
+    {
+      "input": "45\n",
+      "expected_output": "134903163\n",
+      "is_sample": false
+    },
+    {
+      "input": "50\n",
+      "expected_output": "586268941\n",
+      "is_sample": false
+    },
+    {
+      "input": "99\n",
+      "expected_output": "94208912\n",
+      "is_sample": false
+    },
+    {
+      "input": "100\n",
+      "expected_output": "687995182\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000\n",
+      "expected_output": "517691607\n",
+      "is_sample": false
+    },
+    {
+      "input": "10000\n",
+      "expected_output": "271496360\n",
+      "is_sample": false
+    },
+    {
+      "input": "100000\n",
+      "expected_output": "911435502\n",
+      "is_sample": false
+    },
+    {
+      "input": "500000\n",
+      "expected_output": "316366708\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000000\n",
+      "expected_output": "918091266\n",
+      "is_sample": false
+    },
+    {
+      "input": "33\n",
+      "expected_output": "3524578\n",
+      "is_sample": false
+    },
+    {
+      "input": "88\n",
+      "expected_output": "665487541\n",
+      "is_sample": false
+    },
+    {
+      "input": "200\n",
+      "expected_output": "349361645\n",
+      "is_sample": false
+    }
+  ],
+  "balanced-parens": [
+    {
+      "input": "([]{})\n",
+      "expected_output": "YES\n",
+      "is_sample": true
+    },
+    {
+      "input": "([)]\n",
+      "expected_output": "NO\n",
+      "is_sample": true
+    },
+    {
+      "input": "\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "{{{}}}\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "(((\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": ")))\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "()\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "()()\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "(())\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "[(])\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "[({})]\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "{\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "}\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "()[]{}\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "(]\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "[)\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "((()))\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "{[}]\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "{[()]}\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "][\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "(){}[]\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "(\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    }
+  ],
+  "binary-search": [
+    {
+      "input": "5 3\n1 2 3 4 5\n",
+      "expected_output": "2\n",
+      "is_sample": true
+    },
+    {
+      "input": "5 10\n1 2 3 4 5\n",
+      "expected_output": "-1\n",
+      "is_sample": true
+    },
+    {
+      "input": "1 7\n7\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 5\n7\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 2\n1 2 2 2 3 4\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 1\n1 2 3 4 5\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 5\n1 2 3 4 5\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 0\n1 2 3 4 5\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 6\n1 2 3 4 5\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 7\n1 2 3 4 5 6 7 8 9 10\n",
+      "expected_output": "6\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 1\n1 2 3 4 5 6 7 8 9 10\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 10\n1 2 3 4 5 6 7 8 9 10\n",
+      "expected_output": "9\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 11\n1 2 3 4 5 6 7 8 9 10\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "8 3\n1 1 2 2 3 3 4 4\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "8 4\n1 1 2 2 3 3 4 4\n",
+      "expected_output": "6\n",
+      "is_sample": false
+    },
+    {
+      "input": "8 5\n1 1 2 2 3 3 4 4\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 1\n1 2\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n1 2\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 -1\n-5 -1 10\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 -5\n-5 -1 10\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 10\n-5 -1 10\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 -100\n-50 -25 0 50\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    }
+  ],
+  "array-reverse": [
+    {
+      "input": "5\n1 2 3 4 5\n",
+      "expected_output": "5 4 3 2 1\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n42\n",
+      "expected_output": "42\n",
+      "is_sample": true
+    },
+    {
+      "input": "3\n-1 0 1\n",
+      "expected_output": "1 0 -1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 2\n",
+      "expected_output": "2 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n2 1\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1 1 1 1\n",
+      "expected_output": "1 1 1 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n1 2 3 4 5 6\n",
+      "expected_output": "6 5 4 3 2 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n1 2 3 4 5 6 7 8 9 10\n",
+      "expected_output": "10 9 8 7 6 5 4 3 2 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-1 -2 -3 -4 -5\n",
+      "expected_output": "-5 -4 -3 -2 -1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n5 5 5 5 5\n",
+      "expected_output": "5 5 5 5 5\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-1000000000\n",
+      "expected_output": "-1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n1000000000\n",
+      "expected_output": "1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n100 -100 50\n",
+      "expected_output": "50 -100 100\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n0 1 0 1\n",
+      "expected_output": "1 0 1 0\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n7 6 5 4 3 2 1\n",
+      "expected_output": "1 2 3 4 5 6 7\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-5 5\n",
+      "expected_output": "5 -5\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n3 2 1\n",
+      "expected_output": "1 2 3\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n8 7 6 5 4 3 2 1\n",
+      "expected_output": "1 2 3 4 5 6 7 8\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n-1 -1 -1\n",
+      "expected_output": "-1 -1 -1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n0 0 0 0 0\n",
+      "expected_output": "0 0 0 0 0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n0 0\n",
+      "expected_output": "0 0\n",
+      "is_sample": false
+    }
+  ],
+  "prime-check": [
+    {
+      "input": "13\n",
+      "expected_output": "YES\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n",
+      "expected_output": "NO\n",
+      "is_sample": true
+    },
+    {
+      "input": "2\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "9\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "999999999989\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "11\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "12\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "15\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "17\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "25\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "49\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "97\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "100\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000000007\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000000008\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    }
+  ],
+  "count-distinct": [
+    {
+      "input": "6\n1 2 2 3 3 3\n",
+      "expected_output": "3\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n5\n",
+      "expected_output": "1\n",
+      "is_sample": true
+    },
+    {
+      "input": "5\n7 7 7 7 7\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1 2 3 4\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 2\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n1 2 3 4 5 6 7 8 9 10\n",
+      "expected_output": "10\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n1 1 1 1 1 1 1 1 1 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-1 -1 0 1 1\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n1000000000 -1000000000 1000000000 -1000000000 0 0\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n0 0 0\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n0 1 -1\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n2 2 2 3\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n10 20 10 20 10\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n1 2 1 2 3 3 4 4\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-1000000000\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n-1 1 -2 2\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n5 4 3 2 1\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n1 2 3 1 2 3\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n1 1 2 2 3 3 4\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "9\n9 8 7 6 5 4 3 2 1\n",
+      "expected_output": "9\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n0 1\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    }
+  ],
+  "merge-sorted": [
+    {
+      "input": "3 3\n1 3 5\n2 4 6\n",
+      "expected_output": "1 2 3 4 5 6\n",
+      "is_sample": true
+    },
+    {
+      "input": "0 3\n\n1 2 3\n",
+      "expected_output": "1 2 3\n",
+      "is_sample": true
+    },
+    {
+      "input": "3 0\n1 2 3\n\n",
+      "expected_output": "1 2 3\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n1 1\n1 1\n",
+      "expected_output": "1 1 1 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 0\n\n\n",
+      "expected_output": "\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1\n1\n2\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1\n2\n1\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1\n1\n1\n",
+      "expected_output": "1 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 3\n1 4\n2 3 5\n",
+      "expected_output": "1 2 3 4 5\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 5\n1 2 3 4 5\n6 7 8 9 10\n",
+      "expected_output": "1 2 3 4 5 6 7 8 9 10\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 5\n6 7 8 9 10\n1 2 3 4 5\n",
+      "expected_output": "1 2 3 4 5 6 7 8 9 10\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n-3 -2 -1\n1 2 3\n",
+      "expected_output": "-3 -2 -1 1 2 3\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n-1 0 1\n-1 0 1\n",
+      "expected_output": "-1 -1 0 0 1 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 1\n1 2 3 4\n0\n",
+      "expected_output": "0 1 2 3 4\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 4\n5\n1 2 3 4\n",
+      "expected_output": "1 2 3 4 5\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 4\n100 200\n1 2 3 4\n",
+      "expected_output": "1 2 3 4 100 200\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n1000000000 1000000000 1000000000\n-1000000000 -1000000000 -1000000000\n",
+      "expected_output": "-1000000000 -1000000000 -1000000000 1000000000 1000000000 1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 0\n-5 -4 -3 -2 -1\n\n",
+      "expected_output": "-5 -4 -3 -2 -1\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 5\n\n-5 -4 -3 -2 -1\n",
+      "expected_output": "-5 -4 -3 -2 -1\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 4\n1 3 5 7\n2 4 6 8\n",
+      "expected_output": "1 2 3 4 5 6 7 8\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 6\n0 0 0 0 0 0\n0 0 0 0 0 0\n",
+      "expected_output": "0 0 0 0 0 0 0 0 0 0 0 0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 3\n1 5\n2 3 4\n",
+      "expected_output": "1 2 3 4 5\n",
+      "is_sample": false
+    }
+  ],
+  "longest-subarray-sum": [
+    {
+      "input": "8\n-2 1 -3 4 -1 2 1 -5\n",
+      "expected_output": "6\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n-7\n",
+      "expected_output": "-7\n",
+      "is_sample": true
+    },
+    {
+      "input": "5\n-1 -2 -3 -4 -5\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n5 5 5\n",
+      "expected_output": "15\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-1\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-1 -2\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 -1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-1 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n1 2 3 4 5\n",
+      "expected_output": "15\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-1 -2 -3 -4 -5\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n5 -4 3 -2 1\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n-2 -3 4 -1\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "9\n-2 1 -3 4 -1 2 1 -5 4\n",
+      "expected_output": "6\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n0 0 0 0 0 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n1 0 0 0 0 0\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1000000000 -1 1000000000\n",
+      "expected_output": "1999999999\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-1000000000 -1000000000 -1000000000 -1000000000 -1000000000\n",
+      "expected_output": "-1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n-1 1 -1 1 -1 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n10 -3 -4 7 6 -20 4\n",
+      "expected_output": "16\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n-100 0 -100\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    }
+  ],
+  "climb-stairs": [
+    {
+      "input": "5\n",
+      "expected_output": "8\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n",
+      "expected_output": "1\n",
+      "is_sample": true
+    },
+    {
+      "input": "2\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "45\n",
+      "expected_output": "836311896\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n",
+      "expected_output": "13\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n",
+      "expected_output": "21\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n",
+      "expected_output": "34\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n",
+      "expected_output": "89\n",
+      "is_sample": false
+    },
+    {
+      "input": "20\n",
+      "expected_output": "10946\n",
+      "is_sample": false
+    },
+    {
+      "input": "30\n",
+      "expected_output": "1346269\n",
+      "is_sample": false
+    },
+    {
+      "input": "50\n",
+      "expected_output": "365010934\n",
+      "is_sample": false
+    },
+    {
+      "input": "100\n",
+      "expected_output": "782204094\n",
+      "is_sample": false
+    },
+    {
+      "input": "500\n",
+      "expected_output": "523068127\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000\n",
+      "expected_output": "107579939\n",
+      "is_sample": false
+    },
+    {
+      "input": "10000\n",
+      "expected_output": "24223428\n",
+      "is_sample": false
+    },
+    {
+      "input": "100000\n",
+      "expected_output": "967618232\n",
+      "is_sample": false
+    },
+    {
+      "input": "500000\n",
+      "expected_output": "358316087\n",
+      "is_sample": false
+    },
+    {
+      "input": "1000000\n",
+      "expected_output": "534400663\n",
+      "is_sample": false
+    },
+    {
+      "input": "77\n",
+      "expected_output": "261180706\n",
+      "is_sample": false
+    },
+    {
+      "input": "123\n",
+      "expected_output": "116969271\n",
+      "is_sample": false
+    }
+  ],
+  "valid-anagram": [
+    {
+      "input": "listen\nsilent\n",
+      "expected_output": "YES\n",
+      "is_sample": true
+    },
+    {
+      "input": "hello\nworld\n",
+      "expected_output": "NO\n",
+      "is_sample": true
+    },
+    {
+      "input": "a\na\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "aab\nabb\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "\n\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abc\nabc\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abc\nbca\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abc\ncba\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcd\nabc\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "abc\nabcd\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "aabb\nbbaa\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "aabb\nabab\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "xy\nyx\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "x\ny\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "aaa\naaa\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "aaa\naab\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcdef\nfedcba\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcdef\nfedcbb\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "anagram\nnagaram\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "rat\ncar\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "ab\na\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "a\nab\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    }
+  ],
+  "matrix-transpose": [
+    {
+      "input": "2 3\n1 2 3\n4 5 6\n",
+      "expected_output": "1 4\n2 5\n3 6\n",
+      "is_sample": true
+    },
+    {
+      "input": "1 1\n7\n",
+      "expected_output": "7\n",
+      "is_sample": true
+    },
+    {
+      "input": "3 1\n1\n2\n3\n",
+      "expected_output": "1 2 3\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 3\n1 2 3\n",
+      "expected_output": "1\n2\n3\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n1 2\n3 4\n",
+      "expected_output": "1 3\n2 4\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n1 2 3\n4 5 6\n7 8 9\n",
+      "expected_output": "1 4 7\n2 5 8\n3 6 9\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 4\n1 2 3 4\n5 6 7 8\n",
+      "expected_output": "1 5\n2 6\n3 7\n4 8\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 2\n1 2\n3 4\n5 6\n7 8\n",
+      "expected_output": "1 3 5 7\n2 4 6 8\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1\n-5\n",
+      "expected_output": "-5\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1\n0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 5\n10 20 30 40 50\n",
+      "expected_output": "10\n20\n30\n40\n50\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 1\n10\n20\n30\n40\n50\n",
+      "expected_output": "10 20 30 40 50\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n0 0\n0 0\n",
+      "expected_output": "0 0\n0 0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n-1 -2 -3\n-4 -5 -6\n-7 -8 -9\n",
+      "expected_output": "-1 -4 -7\n-2 -5 -8\n-3 -6 -9\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 3\n1 1 1\n1 1 1\n",
+      "expected_output": "1 1\n1 1\n1 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 2\n1 0\n0 1\n1 1\n",
+      "expected_output": "1 0 1\n0 1 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 4\n1 2 3 4\n5 6 7 8\n9 10 11 12\n13 14 15 16\n",
+      "expected_output": "1 5 9 13\n2 6 10 14\n3 7 11 15\n4 8 12 16\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 2\n100 200\n",
+      "expected_output": "100\n200\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 1\n100\n200\n",
+      "expected_output": "100 200\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 4\n1 2 3 4\n5 6 7 8\n9 10 11 12\n",
+      "expected_output": "1 5 9\n2 6 10\n3 7 11\n4 8 12\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 3\n1 2 3\n4 5 6\n7 8 9\n10 11 12\n",
+      "expected_output": "1 4 7 10\n2 5 8 11\n3 6 9 12\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n-1 -2\n-3 -4\n",
+      "expected_output": "-1 -3\n-2 -4\n",
+      "is_sample": false
+    }
+  ],
+  "bfs-grid-shortest": [
+    {
+      "input": "3 3\n...\n.#.\n...\n",
+      "expected_output": "5\n",
+      "is_sample": true
+    },
+    {
+      "input": "1 1\n.\n",
+      "expected_output": "1\n",
+      "is_sample": true
+    },
+    {
+      "input": "2 2\n.#\n#.\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 4\n....\n###.\n....\n",
+      "expected_output": "6\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1\n#\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 5\n.....\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 1\n.\n.\n.\n.\n.\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n..\n..\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n.#.\n.#.\n...\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 4\n....\n.##.\n.##.\n....\n",
+      "expected_output": "7\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n#..\n...\n...\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n...\n...\n..#\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 5\n.....\n.###.\n.#.#.\n.###.\n.....\n",
+      "expected_output": "9\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 3\n.#.\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 1\n.\n#\n.\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 3\n...\n...\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 5\n.....\n.###.\n.....\n.....\n",
+      "expected_output": "8\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 5\n.....\n.###.\n.....\n",
+      "expected_output": "7\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n...\n...\n...\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n.#\n..\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n..\n#.\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 4\n.###\n.###\n.###\n....\n",
+      "expected_output": "7\n",
+      "is_sample": false
+    }
+  ],
+  "sort-and-median": [
+    {
+      "input": "5\n3 1 4 1 5\n",
+      "expected_output": "3\n",
+      "is_sample": true
+    },
+    {
+      "input": "4\n1 2 3 4\n",
+      "expected_output": "2\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n42\n",
+      "expected_output": "42\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n10 20 30 40 50 60\n",
+      "expected_output": "35\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 2\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1 2 3\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n3 2 1\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n5 4 3 2 1\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n1 1 1 1 1 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n7 6 5 4 3 2 1\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n1 2 3 4 5 6 7 8\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-1000000000\n",
+      "expected_output": "-1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n1000000000\n",
+      "expected_output": "1000000000\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-1 1\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n-2 -1 1 2\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-5 -3 0 3 5\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n-3 -2 -1 1 2 3\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "9\n9 8 7 6 5 4 3 2 1\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n10 9 8 7 6 5 4 3 2 1\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1 1 2 2\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n100 100 100\n",
+      "expected_output": "100\n",
+      "is_sample": false
+    }
+  ],
+  "unique-char-first": [
+    {
+      "input": "leetcode\n",
+      "expected_output": "0\n",
+      "is_sample": true
+    },
+    {
+      "input": "aabb\n",
+      "expected_output": "-1\n",
+      "is_sample": true
+    },
+    {
+      "input": "loveleetcode\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "z\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "a\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "aa\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "abba\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "aabbcc\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcabc\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcabd\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "aabbccd\n",
+      "expected_output": "6\n",
+      "is_sample": false
+    },
+    {
+      "input": "xxyz\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "xyyz\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "xyzz\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "abcdefg\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "aabbcdeff\n",
+      "expected_output": "4\n",
+      "is_sample": false
+    },
+    {
+      "input": "aaa\n",
+      "expected_output": "-1\n",
+      "is_sample": false
+    },
+    {
+      "input": "ab\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "ba\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "xyzxy\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    },
+    {
+      "input": "mississippi\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "swiss\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    }
+  ],
+  "rotate-array": [
+    {
+      "input": "5 2\n1 2 3 4 5\n",
+      "expected_output": "4 5 1 2 3\n",
+      "is_sample": true
+    },
+    {
+      "input": "3 0\n1 2 3\n",
+      "expected_output": "1 2 3\n",
+      "is_sample": true
+    },
+    {
+      "input": "3 4\n1 2 3\n",
+      "expected_output": "3 1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1000000000\n7\n",
+      "expected_output": "7\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 0\n1 2 3 4 5\n",
+      "expected_output": "1 2 3 4 5\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 5\n1 2 3 4 5\n",
+      "expected_output": "1 2 3 4 5\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 10\n1 2 3 4 5\n",
+      "expected_output": "1 2 3 4 5\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 1\n1 2 3 4 5\n",
+      "expected_output": "5 1 2 3 4\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 4\n1 2 3 4 5\n",
+      "expected_output": "2 3 4 5 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 1\n1 2\n",
+      "expected_output": "2 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n1 2\n",
+      "expected_output": "1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 2\n1 2 3 4\n",
+      "expected_output": "3 4 1 2\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 3\n1 2 3 4\n",
+      "expected_output": "2 3 4 1\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 3\n1 2 3 4 5 6\n",
+      "expected_output": "4 5 6 1 2 3\n",
+      "is_sample": false
+    },
+    {
+      "input": "7 3\n1 2 3 4 5 6 7\n",
+      "expected_output": "5 6 7 1 2 3 4\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 0\n5\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 5\n5\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 1\n-1 -2 -3\n",
+      "expected_output": "-3 -1 -2\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 7\n1 2 3 4 5 6 7 8 9 10\n",
+      "expected_output": "4 5 6 7 8 9 10 1 2 3\n",
+      "is_sample": false
+    },
+    {
+      "input": "8 8\n1 2 3 4 5 6 7 8\n",
+      "expected_output": "1 2 3 4 5 6 7 8\n",
+      "is_sample": false
+    },
+    {
+      "input": "8 100\n1 2 3 4 5 6 7 8\n",
+      "expected_output": "5 6 7 8 1 2 3 4\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 999999999\n10 20 30 40 50 60\n",
+      "expected_output": "40 50 60 10 20 30\n",
+      "is_sample": false
+    }
+  ],
+  "count-inversions": [
+    {
+      "input": "5\n5 4 3 2 1\n",
+      "expected_output": "10\n",
+      "is_sample": true
+    },
+    {
+      "input": "5\n1 2 3 4 5\n",
+      "expected_output": "0\n",
+      "is_sample": true
+    },
+    {
+      "input": "4\n2 4 1 3\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n7\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 2\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n2 1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1 2 3\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n3 2 1\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n2 1 3\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1 3 2\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n1 1 1 1 1 1\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n5 1 4 2 3\n",
+      "expected_output": "6\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n10 9 8 7 6 5 4 3 2 1\n",
+      "expected_output": "45\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n1 2 3 4 5 6 7 8 9 10\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n3 1 4 1 5 9 2 6\n",
+      "expected_output": "8\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1 1 1 2\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n2 1 1 1\n",
+      "expected_output": "3\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n1 1 2 2 3\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n6 5 4 3 2 1\n",
+      "expected_output": "15\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n1 3 5 7 2 4 6\n",
+      "expected_output": "6\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-3 -1 -2 0 -5\n",
+      "expected_output": "5\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n0 0 0 0 0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    }
+  ],
+  "valid-sudoku-row": [
+    {
+      "input": "5 3 0 0 7 0 0 0 0\n",
+      "expected_output": "YES\n",
+      "is_sample": true
+    },
+    {
+      "input": "1 2 3 4 5 6 7 8 9\n",
+      "expected_output": "YES\n",
+      "is_sample": true
+    },
+    {
+      "input": "1 1 0 0 0 0 0 0 0\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 0 0 0 0 0 0 0 0\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "9 8 7 6 5 4 3 2 1\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 0 0 0 0 0 0 0 1\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 0 0 0 0 0 0 0 0\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 2 0 4 0 6 0 8 0\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 2 3 4 5 6 7 8 8\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1 1 1 1 1 1 1 1\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 0 0 5 0 0 0 5 0\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "9 0 0 0 0 0 0 0 9\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 3 0 0 3 0 0 3 0\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 0 0 0 0 0 0 0 9\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 0 0 0 0 0 0 0 5\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 1 4 3 6 5 8 7 9\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 9 0 0 0 0 0 9 1\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 2 3 0 0 0 1 2 3\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 0 0 0 0 0 1 1 0\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 1 2 3 4 5 6 7 8\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "8 7 6 5 4 3 2 1 9\n",
+      "expected_output": "YES\n",
+      "is_sample": false
+    },
+    {
+      "input": "0 2 0 4 0 6 0 8 2\n",
+      "expected_output": "NO\n",
+      "is_sample": false
+    }
+  ],
+  "softmax": [
+    {
+      "input": "3\n1 2 3\n",
+      "expected_output": "0.09003057317038046 0.24472847105479764 0.6652409557748218\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n42\n",
+      "expected_output": "1.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "4\n0 0 0 0\n",
+      "expected_output": "0.25 0.25 0.25 0.25\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 -1\n",
+      "expected_output": "0.8807970779778823 0.11920292202211755\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n1 2 3 4 5\n",
+      "expected_output": "0.011656230956039605 0.03168492079612427 0.0861285444362687 0.23412165725273662 0.6364086465588308\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n-100 -100 -100\n",
+      "expected_output": "0.3333333333333333 0.3333333333333333 0.3333333333333333\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1000 1001 1002\n",
+      "expected_output": "0.09003057317038046 0.24472847105479764 0.6652409557748218\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n-1000 -999 -998 -997\n",
+      "expected_output": "0.03205860328008499 0.08714431874203257 0.23688281808991013 0.6439142598879724\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n0 1\n",
+      "expected_output": "0.2689414213699951 0.7310585786300049\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 0\n",
+      "expected_output": "0.7310585786300049 0.2689414213699951\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n0 5 10\n",
+      "expected_output": "4.5094041236354885e-05 0.006692549116589288 0.9932623568421745\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-2 -1 0 1 2\n",
+      "expected_output": "0.011656230956039605 0.03168492079612427 0.0861285444362687 0.23412165725273662 0.6364086465588308\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-1000\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n1000\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n5 5 5 5\n",
+      "expected_output": "0.25 0.25 0.25 0.25\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1 1.5 2\n",
+      "expected_output": "0.1863237232258476 0.3071958857184984 0.506480391055654\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n-3.887 2.416 -2.551 -3.605 -3.975 2.407 0.454\n",
+      "expected_output": "0.0008537143673546857 0.46630568450703386 0.003247356869079431 0.0011318363411858294 0.0007817982175200263 0.46212776219779966 0.06555184750002656\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n-0.781 -4.702 -2.814 0.054 -4.735 -3.012\n",
+      "expected_output": "0.2791599133109662 0.005533302219040477 0.03655378668176306 0.6434116899176995 0.005353683258781217 0.02998762461174957\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n2.013 -0.805 -0.508 -2.218 3.693 2.588 -3.403\n",
+      "expected_output": "0.12045618643552264 0.007194278726095396 0.00968217037807315 0.0017511734196842225 0.6463144103877004 0.214066366070216 0.0005354145827081449\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-1.597 -3.445 4.572 -1.634 -4.073\n",
+      "expected_output": "0.0020837089828409073 0.0003282924245859831 0.9954047820774975 0.0020080206197762344 0.0001751958952994558\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-1.41 -1.56\n",
+      "expected_output": "0.5374298453437496 0.4625701546562504\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n3.071 2.297 0.362 4.731\n",
+      "expected_output": "0.14733879027522453 0.06794745125646219 0.009813260966137808 0.7749004975021755\n",
+      "is_sample": false
+    }
+  ],
+  "relu-activation": [
+    {
+      "input": "5\n-2 -1 0 1 2\n",
+      "expected_output": "0.0 0.0 0.0 1.0 2.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n-7.5\n",
+      "expected_output": "0.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "3\n0 0 0\n",
+      "expected_output": "0.0 0.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n5\n",
+      "expected_output": "5.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-5\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n-1 -2 -3 -4\n",
+      "expected_output": "0.0 0.0 0.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1 2 3 4\n",
+      "expected_output": "1.0 2.0 3.0 4.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n-1 1 -1 1 -1 1\n",
+      "expected_output": "0.0 1.0 0.0 1.0 0.0 1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n0.5 -0.5 0.25 -0.25 0\n",
+      "expected_output": "0.5 0.0 0.25 0.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1000000 -1000000 0\n",
+      "expected_output": "1000000.0 0.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-0.1 0.1\n",
+      "expected_output": "0.0 0.1\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n-8 -7 -6 -5 0 5 6 7\n",
+      "expected_output": "0.0 0.0 0.0 0.0 0.0 5.0 6.0 7.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-1e-9\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n1e-9\n",
+      "expected_output": "1e-09\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-4.278\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n9.188 -2.602 3.969\n",
+      "expected_output": "9.188 0.0 3.969\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-0.936 -0.035\n",
+      "expected_output": "0.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0.282\n",
+      "expected_output": "0.282\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n-2.553 7.046 0.94 5.106 -1.319 -6.476 7.018 6.404 -2.483 -8.085\n",
+      "expected_output": "0.0 7.046 0.94 5.106 0.0 0.0 7.018 6.404 0.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "9\n6.69 -7.426 -2.263 9.564 -4.561 -6.363 -8.729 1.585 -6.268\n",
+      "expected_output": "6.69 0.0 0.0 9.564 0.0 0.0 0.0 1.585 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n6.782\n",
+      "expected_output": "6.782\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-4.494 -8.459 2.47 9.765 6.272\n",
+      "expected_output": "0.0 0.0 2.47 9.765 6.272\n",
+      "is_sample": false
+    }
+  ],
+  "cosine-similarity": [
+    {
+      "input": "3\n1 2 3\n4 5 6\n",
+      "expected_output": "0.9746318461970762\n",
+      "is_sample": true
+    },
+    {
+      "input": "2\n1 0\n0 1\n",
+      "expected_output": "0.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "3\n1 2 3\n2 4 6\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1 2 3\n-1 -2 -3\n",
+      "expected_output": "-1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n0 0 0\n1 2 3\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1 2 3\n0 0 0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n0 0 0\n0 0 0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n5\n3\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n-5\n3\n",
+      "expected_output": "-1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1 1 1 1\n1 1 1 1\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1 1 1 1\n-1 -1 -1 -1\n",
+      "expected_output": "-1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n3 4\n4 3\n",
+      "expected_output": "0.96\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 2\n2 4\n",
+      "expected_output": "0.9999999999999998\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n1 0 0 0 0\n0 1 0 0 0\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1 0 0\n1 1 0\n",
+      "expected_output": "0.7071067811865475\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n0.2 2.016 -3.833 -1.204 -2.104\n-2.753 0.687 -3.998 2.744 1.888\n",
+      "expected_output": "0.3017167870791427\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1.935 -1.216 -0.95 1.913\n-1.739 -4.264 3.415 1.172\n",
+      "expected_output": "0.04468013820331641\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n0.11 0.886\n-2.3 -1.846\n",
+      "expected_output": "-0.7172522856370127\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n3.218 -2.103 -1.554 -4.042 -0.239 -3.094 -3.7\n2.471 2.766 -4.566 4.606 1.799 2.099 2.386\n",
+      "expected_output": "-0.40093756435385414\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n2.37 1.534 -1.713 3.305 1.306 0.9 0.405\n-2.667 -0.444 2.941 1.838 -1.541 3.196 3.394\n",
+      "expected_output": "-0.11421293625730435\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-2.22 -4.907\n3.832 0.8\n",
+      "expected_output": "-0.5896880654520787\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n1.468 0.432 4.947 -1.433 -3.01 -3.885\n-1.599 3.381 1.067 -4.407 -0.668 -4.52\n",
+      "expected_output": "0.5585316217749376\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n-0.261 -3.573 4.325 2.352 -4.946 1.494\n4.21 -4.369 -4.256 -0.648 -3.216 0.237\n",
+      "expected_output": "0.16742934252641709\n",
+      "is_sample": false
+    }
+  ],
+  "mean-squared-error": [
+    {
+      "input": "3\n1 2 3\n1 2 3\n",
+      "expected_output": "0.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "4\n0 0 0 0\n1 1 1 1\n",
+      "expected_output": "1.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "2\n3 5\n1 2\n",
+      "expected_output": "6.5\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0\n0\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n100\n100\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n1\n0\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n1 2 3 4 5\n5 4 3 2 1\n",
+      "expected_output": "8.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n-1 -2 -3\n-1 -2 -3\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1e-3 2e-3\n1e-3 2e-3\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n10 20 30 40\n11 19 31 39\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n100 -100\n100 -100\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n1.5 2.5 3.5\n1 2 3\n",
+      "expected_output": "0.25\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-2.416 -4.232 -3.023 -8.857 -0.016\n-1.646 -4.847 -3.936 -9.568 -0.315\n",
+      "expected_output": "0.4799232000000001\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n-9.603 -4.927 7.635 -6.468 9.492 5.038 -2.39 1.915 -6.576 -8.458\n-8.667 -4.568 7.922 -6.918 9.852 5.215 -1.432 2.258 -7.144 -8.856\n",
+      "expected_output": "0.29672160000000003\n",
+      "is_sample": false
+    },
+    {
+      "input": "12\n0.112 1.16 2.489 1.839 3.814 -5.154 3.434 -0.037 -2.406 -6.683 -6.851 6.577\n0.613 0.737 2.641 2.419 4.044 -4.914 3.265 -0.146 -2.526 -5.807 -6.881 5.772\n",
+      "expected_output": "0.19758974999999987\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n7.421 3.318 0.136 -4.674 -4.105 -6.684 3.386 -8.715 8.933 -7.618\n7.173 3.166 0.411 -4.231 -3.983 -6.343 2.443 -9.005 8.896 -7.945\n",
+      "expected_output": "0.15692940000000014\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n-10.264 10.228 2.908 -4.156 -1.081 -6.173 -5.391 -8.323\n-9.447 9.843 1.952 -4.746 -0.408 -6.503 -5.712 -8.739\n",
+      "expected_output": "0.36445950000000016\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n2.635 -4.17 6.274 7.522 -7.1 0.386 -9.25\n2.993 -4.452 5.331 7.692 -6.743 0.51 -9.399\n",
+      "expected_output": "0.1844089999999998\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n8.382 1.385 -9.646 -2.28 -9.184 7.769 6.249\n8.448 0.774 -9.978 -1.746 -9.333 6.978 7.125\n",
+      "expected_output": "0.3126164285714287\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n2.73 -1.967\n2.425 -2.594\n",
+      "expected_output": "0.2430769999999999\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n6.193 6.541 -1.716 -9.812 5.113 10.294 -1.578 8.094\n6.062 6.77 -2.38 -8.937 5.388 9.902 -0.741 7.986\n",
+      "expected_output": "0.277205625\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n-3.227 -9.231 -2.748 -7.252 -9.391 2.8 4.368\n-3.443 -9.828 -3.439 -7.325 -8.662 2.295 4.883\n",
+      "expected_output": "0.2767951428571425\n",
+      "is_sample": false
+    }
+  ],
+  "binary-cross-entropy": [
+    {
+      "input": "4\n0.9 0.1 0.8 0.35\n1 0 1 0\n",
+      "expected_output": "0.21616187468057912\n",
+      "is_sample": true
+    },
+    {
+      "input": "1\n0.5\n1\n",
+      "expected_output": "0.6931471805599453\n",
+      "is_sample": true
+    },
+    {
+      "input": "2\n0.9999 0.0001\n1 0\n",
+      "expected_output": "0.00010000500033334732\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0.5\n0\n",
+      "expected_output": "0.6931471805599453\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n0.99 0.99\n1 1\n",
+      "expected_output": "0.01005033585350145\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n0.01 0.01\n0 0\n",
+      "expected_output": "0.01005033585350145\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n0.7 0.2 0.5\n1 0 1\n",
+      "expected_output": "0.4243218919376292\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n0.5 0.5 0.5 0.5\n0 0 1 1\n",
+      "expected_output": "0.6931471805599453\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0.9\n1\n",
+      "expected_output": "0.10536051565782628\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0.1\n0\n",
+      "expected_output": "0.10536051565782628\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0.9\n0\n",
+      "expected_output": "2.302585092994046\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0.1\n1\n",
+      "expected_output": "2.3025850929940455\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n0.9 0.8 0.7 0.3 0.2 0.1\n1 1 1 0 0 0\n",
+      "expected_output": "0.22839300363692283\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n0.41 0.58\n0 0\n",
+      "expected_output": "0.6975666548935473\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n0.534 0.772 0.077 0.755 0.619 0.099 0.078 0.544 0.316 0.347\n0 1 1 1 0 1 1 0 1 0\n",
+      "expected_output": "1.2059419230239627\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n0.254 0.506 0.751 0.298 0.146 0.369 0.112\n1 1 1 0 1 1 1\n",
+      "expected_output": "1.1145964033907219\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n0.796 0.575 0.945 0.695\n1 0 1 0\n",
+      "expected_output": "0.5819590142646485\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n0.554 0.379 0.726 0.562 0.574 0.204\n0 0 1 0 1 0\n",
+      "expected_output": "0.5354806887623479\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n0.051 0.694 0.217 0.321 0.567 0.896 0.071 0.634 0.082 0.747\n1 0 0 1 1 0 0 1 1 1\n",
+      "expected_output": "1.1693875907506586\n",
+      "is_sample": false
+    },
+    {
+      "input": "7\n0.684 0.184 0.395 0.33 0.169 0.087 0.098\n0 1 1 1 1 0 1\n",
+      "expected_output": "1.2962897840184\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n0.295 0.496 0.314 0.092\n0 1 1 1\n",
+      "expected_output": "1.1487664558585147\n",
+      "is_sample": false
+    },
+    {
+      "input": "12\n0.101 0.945 0.881 0.491 0.105 0.736 0.314 0.443 0.932 0.876 0.813 0.117\n0 0 1 1 0 0 0 1 0 0 0 1\n",
+      "expected_output": "1.256387777727098\n",
+      "is_sample": false
+    },
+    {
+      "input": "12\n0.641 0.418 0.183 0.101 0.604 0.688 0.945 0.401 0.191 0.887 0.215 0.259\n1 1 1 0 1 1 1 0 1 1 1 1\n",
+      "expected_output": "0.7693657674472013\n",
+      "is_sample": false
+    }
+  ],
+  "accuracy-score": [
+    {
+      "input": "5\n0 1 1 2 2\n0 1 2 2 2\n",
+      "expected_output": "0.8\n",
+      "is_sample": true
+    },
+    {
+      "input": "3\n1 1 1\n0 0 0\n",
+      "expected_output": "0.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "4\n7 7 7 7\n7 7 7 7\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0\n0\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1\n0\n1\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n0 0\n0 0\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n0 1\n1 0\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n0 0 0 0 0 1 1 1 1 1\n0 0 1 1 0 0 0 1 1 1\n",
+      "expected_output": "0.6\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n3 3 3 3\n1 2 3 4\n",
+      "expected_output": "0.25\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n0 1 2 3 4 5\n0 1 2 3 4 5\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n0 1 2 3 4 5\n5 4 3 2 1 0\n",
+      "expected_output": "0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n1 2 3 1 2 3 1 2\n1 2 3 1 2 3 1 2\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "12\n0 3 4 3 4 2 2 4 3 3 4 0\n0 0 4 3 0 2 1 4 3 0 2 4\n",
+      "expected_output": "0.5\n",
+      "is_sample": false
+    },
+    {
+      "input": "19\n1 1 0 1 2 0 2 4 3 4 4 2 0 1 2 1 3 0 3\n2 1 2 1 3 0 2 4 4 4 3 2 4 1 2 1 0 0 4\n",
+      "expected_output": "0.5789473684210527\n",
+      "is_sample": false
+    },
+    {
+      "input": "18\n3 3 2 0 4 2 4 4 3 2 0 4 1 1 2 3 1 1\n3 3 2 4 4 2 4 4 3 2 0 4 1 3 2 3 4 0\n",
+      "expected_output": "0.7777777777777778\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n1 4 2 0 4 1\n3 4 2 0 1 4\n",
+      "expected_output": "0.5\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n4 4 2 4 4\n4 4 0 4 4\n",
+      "expected_output": "0.8\n",
+      "is_sample": false
+    },
+    {
+      "input": "10\n4 3 4 1 0 4 0 3 3 0\n4 0 2 3 1 4 0 3 3 2\n",
+      "expected_output": "0.5\n",
+      "is_sample": false
+    },
+    {
+      "input": "18\n0 4 1 2 0 2 4 3 3 0 0 4 4 4 3 4 2 4\n0 1 0 0 2 2 4 0 0 3 0 4 3 2 3 4 2 2\n",
+      "expected_output": "0.4444444444444444\n",
+      "is_sample": false
+    },
+    {
+      "input": "15\n3 2 0 1 4 3 0 0 3 3 4 3 4 2 2\n3 2 0 1 4 3 2 0 3 3 4 4 3 1 3\n",
+      "expected_output": "0.6666666666666666\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 4\n4 4\n",
+      "expected_output": "0.5\n",
+      "is_sample": false
+    },
+    {
+      "input": "14\n0 1 3 1 4 3 0 4 1 0 4 3 0 3\n0 1 3 1 4 3 0 4 1 3 4 0 0 3\n",
+      "expected_output": "0.8571428571428571\n",
+      "is_sample": false
+    }
+  ],
+  "matrix-vector-multiply": [
+    {
+      "input": "2 3\n1 2 3\n4 5 6\n1 1 1\n",
+      "expected_output": "6.0 15.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "1 1\n3\n2\n",
+      "expected_output": "6.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "3 2\n1 0\n0 1\n1 1\n2 3\n",
+      "expected_output": "2.0 3.0 5.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n1 0\n0 1\n5 7\n",
+      "expected_output": "5.0 7.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n0 0\n0 0\n1 2\n",
+      "expected_output": "0.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n1 0 0\n0 1 0\n0 0 1\n9 8 7\n",
+      "expected_output": "9.0 8.0 7.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 3\n1 2 3\n4 5 6\n",
+      "expected_output": "32.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 1\n1\n2\n3\n5\n",
+      "expected_output": "5.0 10.0 15.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 4\n1 2 3 4\n-1 -2 -3 -4\n1 1 1 1\n",
+      "expected_output": "10.0 -10.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n1 2\n3 4\n5 6\n",
+      "expected_output": "17.0 39.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3\n1 2 3\n4 5 6\n7 8 9\n1 0 1\n",
+      "expected_output": "4.0 10.0 16.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 2\n1 0\n0 1\n2 0\n0 2\n1 1\n",
+      "expected_output": "1.0 1.0 2.0 2.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 3\n0.34 0.21 1.76\n0.03 1.28 -0.38\n-2.07 1.84 0.94\n-0.04 -1.68 1.57\n0.34 0.05 -0.17\n-2.83 -0.46 -2.21\n1.03 2.7 -2.66\n",
+      "expected_output": "-3.7644 4.497700000000001 0.335500000000001 -8.753400000000001 0.9374 1.7217\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 6\n1.19 -2.43 -1.57 -1.41 -2.91 2.29\n2.39 0.79 -0.89 -0.38 -1.8 1.77\n2.08 0.65 -2.84 -2.41 0.44 0.54\n1.18 1.67 -1.65 2.92 -0.17 0.98\n1.69 -2.33 -2.94 -0.8 -0.48 -1.1\n1.8 2.48 0.83 -0.18 0.63 -2.07\n",
+      "expected_output": "-11.5073 0.7930000000000005 2.5920000000000005 2.2348 -3.0580000000000003\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 4\n-0.2 2.55 -1.66 0.8\n0.43 -1.66 -2.05 2.62\n0.92 1.87 1.17 0.41\n0.3 2.51 0.46 1.6\n1.3 -2.93 -0.27 -1.24\n0.82 -2.84 1.45 1.09\n-0.98 2.38 0.89 2.16\n",
+      "expected_output": "6.515599999999999 -0.5374999999999992 5.475899999999999 9.5452 -11.1661 -3.9178999999999986\n",
+      "is_sample": false
+    },
+    {
+      "input": "8 8\n-2.42 -0.3 0.51 -0.1 -1.7 1.67 2.14 2.97\n0.62 -1.81 -1.54 -2.81 2.91 -0.45 -1.37 -2.88\n-1.11 2.84 1.0 -2.48 -1.62 2.63 -1.09 1.61\n0.91 -2.58 2.24 2.05 2.57 -2.36 -1.57 -1.07\n1.92 0.39 2.8 1.66 -2.56 0.54 -2.48 1.93\n-2.93 -1.33 0.7 1.98 -2.26 1.95 -2.42 -0.72\n1.64 -0.27 1.07 -0.2 0.96 1.75 -0.12 -1.87\n-2.91 -0.26 -1.68 -1.14 -1.81 -1.89 2.89 -0.98\n2.49 -2.78 0.21 2.34 0.7 -1.71 1.01 0.3\n",
+      "expected_output": "-6.312 0.23559999999999925 -22.5015 18.633599999999998 3.5277999999999996 -6.394800000000001 1.5881999999999998 -4.9537\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 1\n-2.72\n2.82\n0.71\n-0.76\n-2.37\n",
+      "expected_output": "6.446400000000001 -6.6834 -1.6827 1.8012000000000001\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 1\n-2.61\n1.65\n-1.68\n-2.41\n-0.31\n",
+      "expected_output": "0.8090999999999999 -0.5115 0.5207999999999999 0.7471\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 2\n2.8 1.05\n-2.54 1.58\n2.21 -0.49\n2.27 -0.93\n",
+      "expected_output": "5.3795 -7.235200000000001 5.4724\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 5\n-1.93 -1.58 -1.03 -0.58 0.26\n1.38 -0.86 -0.93 2.2 2.18\n-2.02 -0.08 -2.49 -1.64 2.51\n",
+      "expected_output": "8.1935 1.4607000000000006\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 5\n-0.45 2.36 -1.55 -1.5 2.92\n-0.13 0.82 2.34 0.14 2.74\n-0.25 2.34 -2.34 0.59 -1.36\n-0.72 2.4 -0.88 -0.53 -1.39\n",
+      "expected_output": "4.0882000000000005 -3.8804000000000003 9.4329\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 3\n1.73 2.28 2.07\n-2.58 -2.64 0.28\n-2.99 1.35 1.92\n-0.51 0.05 -1.59\n-1.15 -0.51 -1.28\n1.6 -1.12 -0.15\n-0.39 0.59 0.24\n",
+      "expected_output": "1.1672999999999998 -0.4842000000000001 2.4234 -0.15319999999999998 -0.15960000000000002 -1.3208000000000002\n",
+      "is_sample": false
+    }
+  ],
+  "matmul": [
+    {
+      "input": "2 2 2\n1 2\n3 4\n5 6\n7 8\n",
+      "expected_output": "19.0 22.0\n43.0 50.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "1 1 1\n3\n4\n",
+      "expected_output": "12.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "2 3 2\n1 0 2\n-1 3 1\n3 1\n2 1\n1 0\n",
+      "expected_output": "5.0 1.0\n4.0 2.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2 2\n1 0\n0 1\n5 6\n7 8\n",
+      "expected_output": "5.0 6.0\n7.0 8.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 3 1\n1 2 3\n4\n5\n6\n",
+      "expected_output": "32.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 1 3\n1\n2\n3\n1 2 3\n",
+      "expected_output": "1.0 2.0 3.0\n2.0 4.0 6.0\n3.0 6.0 9.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2 2\n0 0\n0 0\n1 2\n3 4\n",
+      "expected_output": "0.0 0.0\n0.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2 2\n1 1\n1 1\n1 1\n1 1\n",
+      "expected_output": "2.0 2.0\n2.0 2.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1 2\n5\n2 3\n",
+      "expected_output": "10.0 15.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 1 1\n2\n3\n4\n",
+      "expected_output": "8.0\n12.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 3 4\n2.6 -1.06 0.33\n1.85 1.08 1.55 -1.34\n-0.27 -2.73 0.28 -1.68\n2.35 -1.28 -0.77 -2.82\n",
+      "expected_output": "5.871700000000001 5.279400000000001 3.4791 -2.6338000000000004\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 2 1\n-0.46 -0.74\n1.63 -1.39\n-0.61 2.68\n0.72 0.97\n1.13 2.46\n-1.76 1.62\n-2.61\n-1.47\n",
+      "expected_output": "2.2883999999999998\n-2.211\n-2.3475\n-3.3050999999999995\n-6.5655\n2.2121999999999993\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 5 3\n-2.19 2.63 -1.04 0.5 2.76\n-0.06 1.21 1.58 -1.38 2.51\n1.14 -2.87 2.48 -2.93 2.55\n2.12 2.66 -1.18 -2.68 1.21\n1.17 -2.65 2.13 2.06 -0.15\n1.57 -1.21 -0.11\n-1.43 -0.95 -2.38\n1.29 -0.04 -0.26\n-2.46 1.04 -2.57\n2.57 -1.54 -0.96\n",
+      "expected_output": "-2.677600000000001 -3.5374000000000003 -9.682699999999999\n10.059199999999999 -6.4407 -2.1470000000000002\n22.8544 -5.726299999999999 11.142499999999998\n7.7049 -9.6956 -0.5312000000000001\n2.9210000000000007 3.3899999999999997 0.4742999999999994\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 1 6\n-1.93\n-0.84\n-2.38\n2.1\n-2.3\n0.56 1.54 2.92 -2.51 1.68 -0.84\n",
+      "expected_output": "-1.0808 -2.9722 -5.635599999999999 4.8443 -3.2424 1.6212\n-0.47040000000000004 -1.2936 -2.4528 2.1083999999999996 -1.4111999999999998 0.7055999999999999\n-1.3328 -3.6652 -6.949599999999999 5.973799999999999 -3.9983999999999997 1.9991999999999999\n1.1760000000000002 3.2340000000000004 6.132 -5.271 3.528 -1.764\n-1.288 -3.542 -6.715999999999999 5.772999999999999 -3.8639999999999994 1.9319999999999997\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 6 6\n2.85 1.33 -0.27 -2.27 0.39 2.44\n0.43 1.44 -0.74 -2.84 0.07 -0.94\n0.4 2.84 2.7 2.49 0.89 0.16\n0.23 2.51 -2.95 -2.8 -2.53 -0.3\n2.93 2.41 0.36 2.71 1.34 1.9\n-1.45 -2.3 -1.68 2.14 2.29 0.55\n-2.08 -0.6 -1.38 0.5 1.57 2.15\n0.63 -1.13 -0.86 -1.71 -2.31 -2.76\n-2.26 2.5 0.04 2.8 0.06 -1.33\n-1.34 -0.18 0.85 -1.24 1.34 -2.92\n1.03 -1.8 -2.25 1.95 1.53 -1.63\n-2.78 1.36 2.49 -2.42 2.72 1.62\n",
+      "expected_output": "-7.819599999999999 -0.8629000000000002 -1.819 -3.9348 5.577699999999999 12.7613\n8.1761 -4.628399999999999 -6.773499999999999 1.6135 -8.951 4.5902\n-8.009500000000001 1.4682000000000006 -2.373999999999999 1.1643 -0.6368999999999987 -19.0317\n9.749999999999998 -5.699300000000001 -0.028500000000000303 -13.1726 -14.0529 9.304300000000001\n-12.922899999999998 -3.8970999999999996 -2.0820999999999996 -6.993499999999999 9.9042 -7.850300000000001\n3.325899999999999 -4.4902 1.9477999999999998 -1.0151 10.803 -3.6256000000000004\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 1 6\n-1.63\n0.16\n-2.51 1.67 1.07 2.11 -2.38 -1.68\n",
+      "expected_output": "4.0912999999999995 -2.7220999999999997 -1.7441 -3.4392999999999994 3.8793999999999995 2.7383999999999995\n-0.40159999999999996 0.2672 0.17120000000000002 0.3376 -0.38079999999999997 -0.2688\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1 4\n-2.49\n-1.53 -1.01 -0.2 -0.85\n",
+      "expected_output": "3.8097000000000003 2.5149000000000004 0.49800000000000005 2.1165000000000003\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 3 5\n-2.66 -0.09 -0.33\n1.78 1.25 -1.51\n2.89 1.3 1.47 1.61 -2.91\n2.93 -2.8 0.01 1.48 1.27\n-2.05 -0.7 0.48 2.77 2.19\n",
+      "expected_output": "-7.274600000000001 -2.9750000000000005 -4.069500000000001 -5.329900000000001 6.903600000000001\n11.9022 -0.129 1.9043 0.5331000000000001 -6.8992\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 1 3\n-1.01\n-2.74\n2.27 -1.38 0.69\n",
+      "expected_output": "-2.2927 1.3938 -0.6969\n-6.2198 3.7812 -1.8906\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 3 1\n-1.84 -0.16 2.37\n-0.09 2.36 -0.04\n-2.37 2.81 -2.7\n2.44 -0.51 1.78\n2.9\n-1.92\n2.67\n",
+      "expected_output": "1.2991000000000001\n-4.898999999999999\n-19.4772\n12.8078\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 5 1\n-2.0 -1.14 2.61 -2.65 1.11\n0.59\n0.83\n2.42\n-0.09\n-1.33\n",
+      "expected_output": "2.9521999999999995\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 2 4\n-0.64 2.92\n0.79 -0.19\n2.9 -0.89\n2.63 -1.53\n1.52 -1.62\n-2.52 2.6 2.12 -0.57\n-1.63 1.5 1.09 -2.91\n",
+      "expected_output": "-3.1468 2.7159999999999997 1.8260000000000003 -8.132399999999999\n-1.6811000000000003 1.7690000000000001 1.4677 0.10260000000000008\n-5.8573 6.205 5.177899999999999 0.9369000000000003\n-4.1337 4.543 3.9078999999999997 2.9532000000000003\n-1.1898 1.5220000000000002 1.4566000000000001 3.8478000000000008\n",
+      "is_sample": false
+    }
+  ],
+  "linear-regression-1d": [
+    {
+      "input": "5\n1 2 3 4 5\n2 4 6 8 10\n",
+      "expected_output": "2.0 0.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "2\n0 1\n1 3\n",
+      "expected_output": "2.0 1.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "3\n1 2 3\n5 5 5\n",
+      "expected_output": "0.0 5.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n0 1 2\n1 2 3\n",
+      "expected_output": "1.0 1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n0 1 2 3\n0 -1 -2 -3\n",
+      "expected_output": "-1.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n1 2\n2 4\n",
+      "expected_output": "2.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-2 -1 0 1 2\n-5 -3 -1 1 3\n",
+      "expected_output": "2.0 -1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n0 1 2\n0 0 0\n",
+      "expected_output": "0.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4\n1 2 3 4\n10 20 30 40\n",
+      "expected_output": "10.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n0 1 2 3 4\n1 3 5 7 9\n",
+      "expected_output": "2.0 1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "17\n-8.63 -8.03 -5.55 -5.51 -3.4 -3.06 -3.05 -2.72 0.77 1.13 3.85 5.34 7.11 7.29 7.82 8.61 9.76\n-20.879 -19.295 -13.615 -13.413 -8.487 -7.613 -7.561 -6.948 1.355 2.297 8.643 12.269 16.29 16.763 18.106 19.906 22.529\n",
+      "expected_output": "2.3608424859472392 -0.43209896236241896\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n-7.65 -7.54 0.68 3.65 5.75 7.8 9.29 9.78\n-2.425 -2.394 -0.228 0.509 1.12 1.548 2.047 2.154\n",
+      "expected_output": "0.2618699591818795 -0.4209112889747121\n",
+      "is_sample": false
+    },
+    {
+      "input": "6\n-9.87 -9.82 -1.78 1.74 7.01 9.57\n-17.679 -17.48 -1.767 5.175 15.605 20.622\n",
+      "expected_output": "1.9680212599473543 1.779211161472361\n",
+      "is_sample": false
+    },
+    {
+      "input": "3\n-9.06 2.66 7.09\n-7.021 3.442 7.416\n",
+      "expected_output": "0.8936896759212055 1.0734513745381231\n",
+      "is_sample": false
+    },
+    {
+      "input": "14\n-9.82 -9.62 -3.97 -3.66 -3.06 -2.75 -1.94 -1.13 -0.6 -0.04 0.39 2.79 2.9 5.5\n6.607 6.518 4.159 4.007 3.774 3.677 3.422 3.126 2.715 2.577 2.344 1.468 1.441 0.29\n",
+      "expected_output": "-0.4090339199124205 2.5639329759278833\n",
+      "is_sample": false
+    },
+    {
+      "input": "2\n-7.03 -1.92\n4.388 -0.328\n",
+      "expected_output": "-0.9228962818003912 -2.09996086105675\n",
+      "is_sample": false
+    },
+    {
+      "input": "11\n-9.11 -7.72 -7.48 -3.29 -2.44 -0.39 0.66 4.23 6.32 6.53 7.0\n13.406 11.45 10.991 4.886 3.674 0.656 -0.921 -6.095 -9.251 -9.453 -10.134\n",
+      "expected_output": "-1.4644917239289323 0.07964019007676182\n",
+      "is_sample": false
+    },
+    {
+      "input": "20\n-9.02 -7.99 -6.85 -6.02 -5.44 -5.17 -5.06 -4.04 -3.88 -2.18 -1.28 -0.04 0.86 1.21 3.16 3.92 4.48 4.64 5.3 8.49\n18.72 16.309 13.603 11.734 10.466 9.891 9.591 7.29 6.902 3.014 0.864 -1.819 -3.988 -4.661 -9.153 -11.022 -12.328 -12.552 -14.203 -21.386\n",
+      "expected_output": "-2.2893004096907608 -1.9877236602698425\n",
+      "is_sample": false
+    },
+    {
+      "input": "8\n-8.31 -7.94 -6.58 -1.88 2.35 5.27 6.84 6.91\n22.592 21.672 17.894 5.003 -6.588 -14.492 -18.808 -19.067\n",
+      "expected_output": "-2.7370238057617247 -0.11695743890552102\n",
+      "is_sample": false
+    },
+    {
+      "input": "5\n-7.57 0.67 3.28 5.82 9.58\n3.021 1.776 1.303 0.931 0.338\n",
+      "expected_output": "-0.15690484048418063 1.8434678041807295\n",
+      "is_sample": false
+    },
+    {
+      "input": "17\n-8.59 -7.26 -6.94 -4.53 -3.23 -3.1 -2.12 -1.84 0.59 0.66 0.93 2.72 3.52 4.98 6.48 7.24 8.52\n-2.735 -2.303 -2.177 -1.541 -1.279 -1.27 -1.014 -0.977 -0.328 -0.288 -0.133 0.342 0.435 0.947 1.255 1.499 1.771\n",
+      "expected_output": "0.2617657846210555 -0.4282542002527365\n",
+      "is_sample": false
+    },
+    {
+      "input": "18\n-6.41 -4.35 -3.42 -3.15 -2.52 -1.43 -0.8 1.59 2.01 2.87 3.82 5.11 5.32 7.89 8.19 8.52 9.53 9.57\n-18.284 -12.072 -9.406 -8.511 -6.611 -3.326 -1.408 5.566 6.938 9.477 12.276 16.178 16.76 24.431 25.468 26.397 29.312 29.483\n",
+      "expected_output": "2.9879922997875816 0.8975781126107663\n",
+      "is_sample": false
+    }
+  ],
+  "knn-classify": [
+    {
+      "input": "4 2 3\n0 0 0\n1 0 0\n5 5 1\n6 5 1\n1 1\n",
+      "expected_output": "0\n",
+      "is_sample": true
+    },
+    {
+      "input": "3 1 1\n0 0\n5 1\n10 2\n4\n",
+      "expected_output": "1\n",
+      "is_sample": true
+    },
+    {
+      "input": "4 2 2\n0 0 0\n0 1 1\n5 5 2\n5 6 2\n0 0.5\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1 1\n0 0\n10\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 2 5\n0 0 0\n1 0 0\n0 1 0\n5 5 1\n5 6 1\n2 2\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 1 3\n0 0\n0 0\n0 0\n1 1\n1 1\n1 1\n0.4\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 2 1\n0 0 0\n1 1 1\n2 2 2\n3 3 3\n1.1 1.1\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 1 2\n0 0\n10 2\n20 1\n5\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 1 2\n0 0\n10 1\n5\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 2 3\n0 0 0\n1 0 0\n10 10 1\n11 10 1\n5 5 2\n0.5 0\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 2 1\n3.15 -2.41 0\n0.66 4.29 1\n3.29 -2.63 0\n0.44 4.56 1\n3.15 -2.4 0\n-4.72 -2.42\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "7 4 3\n1.36 -1.35 3.1 4.56 0\n2.82 -2.87 2.79 -0.56 1\n0.96 -1.04 2.84 3.97 0\n2.58 -3.12 2.42 -0.34 1\n0.93 -1.09 2.89 4.07 0\n2.54 -3.1 2.37 -0.46 1\n1.25 -1.04 3.05 4.44 0\n4.32 1.44 0.39 0.24\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3 3\n-1.73 0.47 3.82 0\n3.52 -1.03 4.05 1\n-2.25 3.88 -0.4 2\n-2.06 -0.19 -3.53\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 4 3\n-1.87 4.05 2.42 1.75 0\n-3.47 -0.82 -4.3 0.15 1\n-1.91 3.56 2.49 1.98 0\n-0.97 3.57 -1.14 -1.8\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "9 3 1\n0.05 0.96 -0.02 0\n-3.74 4.13 -1.19 1\n4.73 2.95 -2.42 2\n0.17 1.06 0.01 0\n-3.72 4.32 -0.84 1\n4.22 3.07 -2.39 2\n0.32 0.77 -0.05 0\n-3.94 4.59 -0.84 1\n4.7 3.34 -2.26 2\n1.14 1.15 2.69\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 2 3\n-3.48 -0.02 0\n-0.62 -3.17 1\n4.42 3.5 2\n-3.24 0.33 0\n-0.84 -2.94 1\n-1.44 2.95\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 4 1\n1.74 0.03 0.58 -3.34 0\n-1.46 0.32 -3.99 4.22 1\n1.58 -0.39 0.67 -3.18 0\n-3.66 -3.14 -0.26 2.8\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 1 5\n2.47 0\n-1.92 1\n2.29 0\n-2.06 1\n2.36 0\n-2.39 1\n2.27 0\n-2.22 1\n2.52 0\n-2.39 1\n-1.69\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 2 3\n2.29 4.48 0\n4.27 -0.76 1\n-4.28 -2.27 2\n2.54 4.85 0\n4.05 -0.76 1\n-4.59 -1.9 2\n2.79 4.9 0\n4.58 -1.13 1\n-4.61 -2.2 2\n2.52 4.56 0\n2.76 1.47\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 4 2\n-2.44 2.83 4.52 -3.06 0\n-4.53 -1.69 4.36 -2.9 1\n2.81 1.26 -1.91 -2.17\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 1 5\n-3.07 0\n2.25 1\n-3.31 0\n2.2 1\n-3.44 0\n2.28 1\n-4.01\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "9 2 1\n-0.87 -2.47 0\n1.89 -2.85 1\n2.8 -0.43 2\n-1.2 -2.48 0\n1.45 -2.84 1\n2.8 -0.09 2\n-0.97 -2.56 0\n1.57 -3.0 1\n2.7 -0.49 2\n0.93 -3.67\n",
+      "expected_output": "1\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 3 3\n-3.7 4.82 3.23 0\n-3.5 -0.85 3.91 1\n-3.72 4.75 3.4 0\n-3.59 -1.13 3.5 1\n-3.87 5.12 3.68 0\n-2.0 3.49 -1.6\n",
+      "expected_output": "0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 2 1\n0.57 -2.67 0\n-4.7 2.36 1\n2.76 2.66 2\n0.69 -2.36 0\n0.82 2.95\n",
+      "expected_output": "2\n",
+      "is_sample": false
+    }
+  ],
+  "kmeans-one-iter": [
+    {
+      "input": "4 2 2\n0 0\n0 1\n10 10\n10 11\n0 0\n10 10\n",
+      "expected_output": "0.0 0.5\n10.0 10.5\n",
+      "is_sample": true
+    },
+    {
+      "input": "3 1 1\n1\n2\n3\n0\n",
+      "expected_output": "2.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "2 2 2\n1 1\n1 1\n0 0\n5 5\n",
+      "expected_output": "1.0 1.0\n5.0 5.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 1 2\n0\n1\n2\n10\n11\n12\n0\n10\n",
+      "expected_output": "1.0\n11.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1 1\n5\n0\n",
+      "expected_output": "5.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 2 2\n-1 0\n1 0\n0 -1\n0 1\n-2 0\n2 0\n",
+      "expected_output": "-0.3333333333333333 0.0\n1.0 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 2 3\n0 0\n1 1\n2 2\n0 0\n1 1\n2 2\n",
+      "expected_output": "0.0 0.0\n1.0 1.0\n2.0 2.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 1 2\n0\n0\n0\n100\n100\n0\n100\n",
+      "expected_output": "0.0\n100.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 2 2\n0 0\n0 0\n10 10\n10 10\n0 0\n10 10\n",
+      "expected_output": "0.0 0.0\n10.0 10.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 2 3\n0 0\n0 1\n10 10\n10 11\n5 5\n5 6\n0 0\n5 5\n10 10\n",
+      "expected_output": "0.0 0.5\n5.0 5.5\n10.0 10.5\n",
+      "is_sample": false
+    },
+    {
+      "input": "9 2 1\n-0.63 4.06\n0.17 4.88\n-0.03 3.95\n-0.22 4.15\n-0.49 4.15\n-0.17 4.42\n0.2 4.82\n0.29 4.49\n-0.12 4.06\n0.2 0.3\n",
+      "expected_output": "-0.1111111111111111 4.331111111111111\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 1 2\n3.19\n2.97\n-2.27\n1.55\n0.3\n",
+      "expected_output": "3.08\n-2.27\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 2 1\n1.86 2.72\n1.93 2.69\n2.28 2.87\n2.81 -3.5\n",
+      "expected_output": "2.0233333333333334 2.7600000000000002\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 1 3\n4.22\n4.28\n-3.44\n3.73\n4.19\n0.52\n4.43\n-3.7\n-3.92\n4.45\n-3.94\n2.35\n-1.24\n",
+      "expected_output": "-3.686666666666667\n4.216666666666667\n0.52\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3 1\n-1.7 4.51 -2.95\n-2.17 4.57 -3.39\n-2.41 5.14 -3.38\n2.56 3.87 3.48\n",
+      "expected_output": "-2.0933333333333333 4.739999999999999 -3.24\n",
+      "is_sample": false
+    },
+    {
+      "input": "9 1 1\n-1.36\n-2.23\n-1.98\n-2.02\n-1.91\n-1.52\n-1.98\n-1.56\n-1.59\n0.81\n",
+      "expected_output": "-1.7944444444444443\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 3 3\n5.09 -4.54 2.62\n4.34 -4.81 2.28\n-2.7 1.4 -0.33\n4.53 -4.68 1.85\n-2.03 1.83 -0.16\n4.88 -4.53 2.04\n4.64 -3.37 -0.85\n-2.47 1.81 -0.24\n3.97 -3.55 -0.18\n-2.65 1.72 0.05\n2.06 -3.4 -0.76\n-2.86 3.57 0.34\n-0.31 -0.6 2.12\n",
+      "expected_output": "4.575 -4.246666666666667 1.2933333333333332\n-2.4625 1.69 -0.17\n-0.31 -0.6 2.12\n",
+      "is_sample": false
+    },
+    {
+      "input": "9 3 2\n4.24 1.7 -1.12\n4.71 1.94 -0.71\n-3.02 -0.6 -0.83\n-2.57 -1.24 -0.88\n-2.41 -1.07 -1.13\n-2.74 -0.97 -1.24\n-2.88 -1.21 -1.1\n-3.17 -0.8 -0.71\n4.24 2.33 -1.62\n-4.11 -2.9 -1.09\n0.39 -1.72 4.64\n",
+      "expected_output": "-2.7983333333333333 -0.9816666666666666 -0.9816666666666666\n4.396666666666667 1.99 -1.1500000000000001\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 3 3\n-1.24 4.59 -0.89\n-3.92 0.29 -4.23\n-0.82 5.39 -0.87\n3.69 4.56 0.9\n-0.69 5.23 -1.49\n-3.88 0.24 -4.48\n-2.46 -1.55 2.91\n3.36 -4.88 -4.14\n1.36 4.24 1.33\n",
+      "expected_output": "-3.9 0.265 -4.355\n3.36 -4.88 -4.14\n0.23500000000000001 4.9425 -0.5875\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 2 2\n-4.61 -0.65\n3.77 -4.54\n-4.67 -0.86\n-4.15 -0.75\n-4.46 -0.32\n4.31 -3.87\n4.4 -4.8\n4.25 -4.82\n3.91 -3.99\n3.72 -4.14\n2.64 -0.92\n-2.84 -0.61\n",
+      "expected_output": "4.06 -4.36\n-4.4725 -0.645\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 1 3\n1.67\n1.08\n-1.98\n0.62\n0.35\n0.18\n-3.39\n-0.23\n-1.38\n",
+      "expected_output": "-3.39\n0.78\n-1.98\n",
+      "is_sample": false
+    },
+    {
+      "input": "8 2 3\n-3.35 3.12\n-2.62 3.0\n-2.13 1.97\n-3.23 3.17\n-2.93 1.69\n-3.39 2.6\n-3.91 2.21\n-2.93 2.98\n-2.37 -0.68\n-0.11 4.12\n-1.24 3.63\n",
+      "expected_output": "-2.93 1.69\n-0.11 4.12\n-3.0800000000000005 2.7214285714285715\n",
+      "is_sample": false
+    },
+    {
+      "input": "7 2 3\n-1.03 -0.15\n1.85 -2.13\n-0.98 -0.78\n-1.35 -0.81\n0.51 4.5\n-0.75 -0.02\n-1.22 -0.52\n3.31 2.29\n-3.72 4.35\n-1.63 4.2\n",
+      "expected_output": "1.85 -2.13\n-3.72 4.35\n-0.8033333333333333 0.36999999999999994\n",
+      "is_sample": false
+    },
+    {
+      "input": "10 3 1\n-0.51 -1.63 -3.82\n0.08 -1.38 -3.8\n-0.55 -1.91 -3.37\n-0.67 -1.72 -4.0\n-0.65 -1.31 -3.22\n-0.66 -1.39 -3.74\n0.11 -1.59 -3.05\n-0.23 -1.85 -3.88\n-0.62 -1.8 -3.43\n-0.02 -1.36 -3.27\n-4.21 1.43 -0.38\n",
+      "expected_output": "-0.372 -1.5939999999999999 -3.558\n",
+      "is_sample": false
+    }
+  ],
+  "mlp-forward": [
+    {
+      "input": "2 2 2\n1 0\n0 1\n0 0\n1 -1\n1 1\n0 0\n1 2\n",
+      "expected_output": "0.017986209962091555 0.9820137900379085\n",
+      "is_sample": true
+    },
+    {
+      "input": "1 1 2\n1\n0\n1\n-1\n0 0\n2\n",
+      "expected_output": "0.9820137900379085 0.017986209962091555\n",
+      "is_sample": true
+    },
+    {
+      "input": "2 3 3\n1 0\n0 1\n1 1\n0 0 0\n1 0 0\n0 1 0\n0 0 1\n0 0 0\n1 1\n",
+      "expected_output": "0.21194155761708544 0.21194155761708544 0.5761168847658291\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1 1\n1\n0\n1\n0\n1\n",
+      "expected_output": "1.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2 2\n-1 -1\n-1 -1\n0 0\n1 1\n1 1\n0 0\n1 1\n",
+      "expected_output": "0.5 0.5\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1 2\n0\n0\n1\n-1\n0 0\n1\n",
+      "expected_output": "0.5 0.5\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 4 4\n0.63 1.31\n0.06 0.7\n0.68 1.07\n-1.39 -0.99\n0.99 0.49 -0.48 0.48\n-0.99 -0.42 -0.18 -0.81\n-1.09 0.02 0.44 -0.55\n0.48 1.45 -1.33 -0.67\n-1.23 0.53 -0.26 -0.18\n-0.51 0.55 0.52 -0.11\n1.3 -1.08\n",
+      "expected_output": "0.09869582323783488 0.27386153386334466 0.49349692497063585 0.13394571792818452\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 5 2\n1.18 -1.26 0.76\n-1.21 1.28 0.82\n1.25 0.14 -0.73\n-1.33 -0.25 0.96\n-0.94 1.44 -0.51\n-0.27 -0.62 -0.56 -0.04 -0.3\n-0.04 0.31 -1.21 0.46 -1.3\n-0.37 -0.61 1.27 -0.3 0.95\n0.2 0.85\n-1.06 1.07 1.46\n",
+      "expected_output": "0.7038422494178111 0.2961577505821888\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 4 3\n-0.81 1.01 0.18 -1.1\n-0.96 1.35 -0.53 -0.27\n-1.21 1.12 -0.76 0.19\n0.67 0.11 -0.37 -0.72\n0.39 -0.49 0.23 0.91\n1.27 0.51 0.29 -1.03\n0.94 1.23 -0.46 -1.31\n0.1 -0.21 1.05 0.76\n-0.14 0.06 -0.04\n0.65 0.56 0.64 -1.13\n",
+      "expected_output": "0.16266578781038357 0.06320584078491573 0.7741283714047008\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 1 2\n-0.71 0.17 -1.42\n0.21\n-0.54\n-0.49\n-0.84 -0.24\n0.31 -1.81 1.34\n",
+      "expected_output": "0.3543436937742045 0.6456563062257954\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 5 3\n0.16\n0.96\n0.46\n0.5\n-0.07\n0.04 -0.27 -0.79 0.56 0.33\n-1.49 0.83 1.46 -0.27 1.26\n-0.85 0.4 0.9 -0.28 -0.63\n-1.09 0.13 -0.58 -0.07 0.35\n-0.53 -0.19 -0.92\n0.65\n",
+      "expected_output": "0.43826249354573515 0.3356950072430215 0.22604249921124342\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 3 2\n-0.87 0.41 -0.14 0.95\n0.75 -0.14 -0.22 0.24\n0.3 -0.07 0.14 -0.39\n0.38 -0.03 -0.74\n0.4 -0.53 -0.48\n0.25 1.11 -0.29\n-0.2 0.28\n1.4 1.2 1.95 -1.75\n",
+      "expected_output": "0.3567025438662079 0.6432974561337921\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 1 3\n-0.23 -0.31 -1.11\n-0.6\n-1.13\n0.49\n1.08\n0.51 0.25 -0.65\n1.21 1.66 1.19\n",
+      "expected_output": "0.4797226588941675 0.36989091688625114 0.15038642421958134\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 2 4\n0.54\n-1.3\n-0.34 -0.45\n0.93 0.99\n-1.37 -1.09\n-0.74 -1.04\n-0.06 1.33\n-0.2 0.36 0.02 0.84\n-0.43\n",
+      "expected_output": "0.15797030382703536 0.22045356097884344 0.15776980888241304 0.4638063263117081\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 3 4\n-1.39\n0.04\n0.4\n-0.61 -0.04 0.36\n-0.53 1.3 -1.27\n-0.42 1.44 1.41\n-0.02 -0.97 -0.5\n-0.28 -0.42 -0.2\n-0.28 0.77 -0.92 0.69\n-0.49\n",
+      "expected_output": "0.10763707391097849 0.4811149108447738 0.06677348973103868 0.34447452551320906\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 2 2\n0.09 1.06 -1.09\n-0.5 -1.11 -1.36\n0.85 -0.25\n-0.84 1.18\n0.93 0.34\n-0.41 -0.77\n-1.5 0.44 1.66\n",
+      "expected_output": "0.5890404340586651 0.41095956594133487\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 3 4\n-1.02 1.01 0.79\n-0.03 0.26 -1.34\n-1.09 1.42 -1.41\n0.61 -0.66 0.47\n-1.04 -1.2 0.51\n1.32 0.03 1.21\n0.52 1.08 0.18\n1.15 0.53 -0.28\n-0.19 0.67 -0.88 -0.04\n-1.58 1.36 0.19\n",
+      "expected_output": "4.123559614084108e-06 0.9989647526175186 0.00019975063714293436 0.000831373185724333\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 4 3\n1.48 1.23 1.38 0.73\n-0.47 -0.34 -0.4 1.44\n0.21 1.28 0.99 0.24\n-0.96 -0.44 0.93 1.3\n0.32 -0.38 -0.14 -0.21\n-1.25 -0.53 0.36 0.87\n1.12 0.56 -1.4 0.95\n-0.24 0.43 1.41 0.71\n0.18 -0.78 -0.54\n-1.65 1.33 -0.78 -0.13\n",
+      "expected_output": "0.4997874279477528 0.09972454786052502 0.4004880241917221\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 4 2\n1.22\n0.07\n0.55\n-0.83\n-0.19 0.23 0.85 0.53\n0.96 -0.07 0.79 0.9\n0.87 -1.05 0.76 1.39\n0.57 0.33\n-1.95\n",
+      "expected_output": "0.32714309717588214 0.6728569028241178\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 5 2\n0.38 0.41 -1.11\n-1.1 0.74 -0.72\n-0.93 0.49 -1.01\n0.19 -0.8 0.81\n-0.74 -0.93 -0.91\n-0.54 -0.89 0.5 -0.97 0.78\n-0.03 -0.71 -1.15 -0.92 0.42\n0.1 0.37 -0.45 -0.36 1.14\n-0.09 -0.93\n-1.72 1.77 -1.87\n",
+      "expected_output": "0.0002646499139147668 0.9997353500860854\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 2 4\n-0.53\n-1.38\n0.22 -0.54\n0.66 1.2\n0.43 -0.43\n1.49 0.19\n-0.67 0.81\n-0.02 -0.22 0.27 -0.03\n-0.42\n",
+      "expected_output": "0.24459325677648683 0.1695674282501983 0.45348339537745724 0.13235591959585769\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 5 2\n1.33 -0.56 0.43 -0.75\n0.31 1.48 -1.26 0.35\n1.37 0.98 -0.8 0.64\n-0.43 0.04 -1.45 0.52\n0.12 -0.72 -0.87 -1.27\n0.66 -0.2 -0.5 0.93 -0.67\n-0.37 -1.34 -0.92 -0.13 -0.87\n1.15 -0.86 0.9 -0.04 0.68\n0.64 0.79\n1.61 0.8 -1.52 -0.88\n",
+      "expected_output": "1.7236805069663082e-06 0.9999982763194931\n",
+      "is_sample": false
+    }
+  ],
+  "scaled-dot-product-attention": [
+    {
+      "input": "1 2\n1 0\n1 0\n3 4\n",
+      "expected_output": "3.0 4.0\n",
+      "is_sample": true
+    },
+    {
+      "input": "2 2\n1 0\n0 1\n1 0\n0 1\n5 0\n0 7\n",
+      "expected_output": "3.3488077466332844 2.311669154713402\n1.6511922533667156 4.688330845286599\n",
+      "is_sample": true
+    },
+    {
+      "input": "2 1\n0\n0\n0\n0\n1\n2\n",
+      "expected_output": "1.5\n1.5\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 1\n5\n3\n7\n",
+      "expected_output": "7.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 1\n0\n0\n0\n0\n0\n0\n1\n2\n3\n",
+      "expected_output": "2.0\n2.0\n2.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n0 0\n0 0\n0 0\n0 0\n1 2\n3 4\n",
+      "expected_output": "2.0 3.0\n2.0 3.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 3\n1 0 0\n0 1 0\n1 0 0\n0 1 0\n5 0 0\n0 7 0\n",
+      "expected_output": "3.2022873784031374 2.5167976702356074 0.0\n1.7977126215968626 4.483202329764392 0.0\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 4\n0.17 -0.05 1.38 -0.36\n-0.16 0.23 -0.35 1.24\n1.14 0.67 -1.33 1.47\n0.15 0.29 0.13 0.05\n1.29 -0.68 -1.07 1.5\n-0.72 -0.67 -0.19 1.19\n",
+      "expected_output": "-0.2505561246715728 -0.6723355416683008 -0.3955276668104557 1.2624017917173196\n0.7881734425486322 -0.6775033504604411 -0.8502948405188042 1.42260386427367\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 1\n-0.41\n-1.5\n0.68\n-0.99\n1.22\n1.15\n-0.36\n1.33\n-1.42\n-0.88\n-0.36\n-0.97\n",
+      "expected_output": "-0.8048703281897704\n-0.5177903642057625\n-1.0162145133170988\n-0.6393668073228815\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 2\n-0.77 0.29\n0.44 0.17\n0.94 1.4\n-0.24 -0.34\n1.31 0.15\n1.05 -0.08\n1.43 -0.12\n-0.85 -0.05\n-0.64 1.17\n0.47 -0.16\n0.01 1.22\n1.29 0.83\n",
+      "expected_output": "0.6395346115509644 0.7640040463917463\n0.12786660968698882 0.7840479184916798\n-0.0241269777556897 0.8300117834147993\n0.3950396842067608 0.7558740572087048\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 3\n0.01 -0.54 0.81\n1.22 1.25 -1.37\n-1.21 -0.54 -0.3\n-0.3 -0.21 -0.55\n-0.19 0.74 0.86\n-1.08 0.17 -0.12\n1.31 -0.75 1.27\n-1.1 -0.47 0.63\n-1.12 0.02 0.61\n1.0 -0.62 -0.64\n-0.1 0.87 1.48\n0.28 -1.04 1.18\n-0.76 -0.68 -0.93\n0.39 -0.5 -0.54\n-0.96 -0.22 0.25\n",
+      "expected_output": "-0.13992173574305566 -0.5070394522135125 0.30459044338662866\n-0.5359424858816971 -0.21411147301520303 0.4510604890056161\n-0.22884044093785819 -0.17442493248029003 0.07600012016016532\n-0.2886050912049708 -0.20038608740169883 0.25521071148562297\n-0.11029321589017613 -0.3511467744427361 0.21313885272948158\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 1\n-1.49\n0.38\n-0.95\n1.11\n-0.09\n-0.48\n-0.49\n-1.27\n-1.39\n0.01\n-0.02\n-1.02\n-1.15\n-0.16\n1.26\n",
+      "expected_output": "-0.49892570713441425\n-0.10394294971101227\n-0.4312182563704277\n0.13471421206745032\n-0.24305733410825028\n",
+      "is_sample": false
+    },
+    {
+      "input": "1 4\n0.51 1.3 -0.6 -0.39\n0.15 -0.8 -1.41 -1.05\n1.18 -0.22 1.13 -0.99\n",
+      "expected_output": "1.18 -0.22 1.13 -0.99\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 4\n-0.41 0.74 1.5 1.45\n0.92 -1.16 0.41 0.68\n-0.68 0.15 -0.52 0.54\n0.78 0.56 -0.88 -1.46\n-0.74 -0.04 -1.32 0.69\n0.8 0.59 0.03 1.4\n",
+      "expected_output": "-0.533917713057333 0.04430639011290913 -1.139343449758052 0.78501196346058\n-0.09215934830907413 0.22502572114628783 -0.7520877404008118 0.9886797809743879\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 3\n-0.97 1.19 0.61\n-0.2 1.07 0.26\n-1.19 -1.4 -0.06\n1.22 1.12 1.14\n-0.94 0.04 1.03\n-0.21 -0.62 -1.18\n1.13 0.3 1.19\n1.45 -0.36 -0.55\n-0.73 -0.38 1.46\n-0.33 -0.68 0.2\n1.45 -1.09 -0.29\n-0.61 0.3 -1.22\n",
+      "expected_output": "-0.16907671286324982 -0.5338155341314141 0.7298794692957027\n0.07473407443753438 -0.5503650254299378 0.2462679372055024\n-0.3813567478863621 -0.4881525454249334 0.494641884597489\n0.7739652785546738 -0.74879743102737 -0.22929287413112323\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 1\n0.15\n-1.03\n1.25\n-1.39\n-0.44\n-1.39\n-1.34\n-0.93\n-0.98\n1.29\n0.17\n0.38\n1.02\n0.26\n-0.88\n-0.78\n-1.23\n-0.18\n",
+      "expected_output": "-0.358717691578571\n0.08620956639455686\n-0.6596778003888683\n0.18495783417400694\n-0.11955042184236102\n0.18495783417400694\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 1\n-0.85\n0.99\n0.42\n-0.04\n0.99\n-0.33\n0.97\n-0.23\n0.22\n-0.63\n-0.84\n0.7\n1.05\n-1.28\n-0.78\n0.96\n1.39\n0.3\n",
+      "expected_output": "0.42751663530915845\n0.32447356823804463\n0.26528913888098266\n0.2767130190726279\n0.32447356823804463\n0.3141951670313528\n",
+      "is_sample": false
+    },
+    {
+      "input": "3 4\n-1.23 -0.69 -0.27 0.06\n-0.06 -0.32 -0.77 0.77\n-0.1 -0.23 0.19 1.02\n0.17 -1.11 0.64 1.36\n0.69 -1.49 -0.95 0.75\n-1.15 0.33 -0.62 0.76\n-0.66 0.7 1.26 -0.55\n-0.78 -0.29 0.39 -1.46\n-0.18 -0.79 -0.84 1.14\n",
+      "expected_output": "-0.48102566751083486 -0.23662298504802604 0.08684103849017165 -0.05620263821338983\n-0.568587309422607 -0.1626505641291287 0.26737074823273693 -0.43527705236589126\n-0.5673168599893367 0.020993957749276648 0.45387532174704803 -0.36368529479261447\n",
+      "is_sample": false
+    },
+    {
+      "input": "4 4\n-0.8 -0.39 0.35 -0.26\n-1.39 -0.76 -1.46 -1.31\n0.91 -0.4 -0.95 0.27\n1.48 0.22 -1.43 -0.72\n0.84 -0.78 -0.9 0.31\n0.79 -0.2 -0.53 -1.5\n-0.72 -0.48 0.34 -0.96\n1.47 0.42 0.74 0.2\n1.3 0.82 -0.54 0.53\n1.15 0.27 -1.09 -0.18\n0.67 -0.59 -0.6 1.18\n1.02 -1.48 -0.37 0.5\n",
+      "expected_output": "0.937930012030757 -0.283690323452287 -0.6623051430346858 0.6680122945161946\n0.9654975092572712 -0.04646646367568189 -0.7636317884191696 0.5506239680678776\n1.1431517652190142 0.0643742565949441 -0.6491881748955796 0.40642881601763314\n1.141557215962492 0.0713851183105472 -0.7650683486095083 0.24191914858555116\n",
+      "is_sample": false
+    },
+    {
+      "input": "5 3\n-1.0 -1.07 -1.22\n-1.19 0.43 -1.42\n0.39 -1.46 0.94\n1.37 1.34 0.48\n1.31 0.05 0.33\n-0.66 0.22 0.09\n-0.45 1.3 1.07\n-1.2 -0.6 0.27\n-0.51 0.17 -0.49\n1.18 0.94 -1.3\n0.14 1.07 -0.3\n1.3 1.46 0.77\n-1.22 -0.62 -1.34\n-1.0 -0.08 -0.4\n0.61 0.04 0.97\n",
+      "expected_output": "-0.5848354026438214 0.014224794064114395 -0.5340989635862119\n-0.24622477226112935 0.2203142470049199 -0.1646762403964589\n-0.3831096398011938 0.178110815905988 -0.4744413098669933\n0.595790499496807 0.565399746738044 0.5965864376949142\n0.29328435600628716 0.38829448534998307 0.35399155608892197\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 2\n-0.28 0.47\n0.52 -0.49\n1.43 0.7\n1.04 0.18\n-0.35 0.76\n0.48 1.18\n",
+      "expected_output": "0.045177921085323924 0.9599695504287181\n0.07262882267434864 0.9738603681002729\n",
+      "is_sample": false
+    },
+    {
+      "input": "6 3\n0.66 0.26 0.7\n1.02 1.29 0.01\n-0.72 -1.41 0.94\n0.8 -1.42 0.03\n0.86 0.28 -0.58\n-0.9 -0.68 0.73\n0.57 0.9 1.0\n1.2 0.88 0.79\n-1.01 0.83 -0.09\n-0.53 -0.16 -0.76\n1.15 -0.42 -0.18\n0.89 -0.92 0.74\n-0.67 1.07 -0.04\n0.67 -0.76 -0.78\n-0.32 0.24 -1.47\n-0.54 0.85 -1.0\n1.39 0.62 -0.83\n-1.24 0.87 1.35\n",
+      "expected_output": "-0.054097066826368584 0.3739996915429089 -0.29035856587636866\n0.09848435316672016 0.22498533826927725 -0.503945884986622\n-0.4309349474225187 0.6454874829396079 -0.02005780419333554\n-0.13552452720648436 0.619453152850508 0.04298072610731105\n0.10213883753180181 0.4100169036005425 -0.46710930923450666\n-0.33603493143731705 0.5684648367375182 -0.3777124575866121\n",
+      "is_sample": false
+    },
+    {
+      "input": "2 1\n0.24\n1.21\n-0.63\n-0.46\n1.26\n0.86\n",
+      "expected_output": "1.055920565883401\n1.0395022250730601\n",
+      "is_sample": false
+    }
+  ]
+}

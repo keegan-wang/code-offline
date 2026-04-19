@@ -1,0 +1,256 @@
+{
+  "two-sum-indices": [
+    "Google",
+    "Amazon",
+    "Meta",
+    "Microsoft",
+    "Apple",
+    "Bloomberg",
+    "Adobe",
+    "LinkedIn"
+  ],
+  "reverse-string": [
+    "Amazon",
+    "Apple",
+    "Microsoft",
+    "Adobe"
+  ],
+  "palindrome-check": [
+    "Meta",
+    "Amazon",
+    "Microsoft",
+    "Apple",
+    "Uber"
+  ],
+  "valid-anagram": [
+    "Meta",
+    "Amazon",
+    "Google",
+    "Microsoft",
+    "Bloomberg",
+    "Goldman Sachs"
+  ],
+  "count-distinct": [
+    "Amazon",
+    "Google",
+    "Microsoft",
+    "Bloomberg"
+  ],
+  "unique-char-first": [
+    "Amazon",
+    "Meta",
+    "Microsoft",
+    "Bloomberg",
+    "Goldman Sachs"
+  ],
+  "rotate-array": [
+    "Amazon",
+    "Microsoft",
+    "Apple",
+    "Bloomberg",
+    "Meta"
+  ],
+  "merge-sorted": [
+    "Amazon",
+    "Meta",
+    "Google",
+    "Microsoft",
+    "Apple",
+    "LinkedIn"
+  ],
+  "longest-subarray-sum": [
+    "Amazon",
+    "Meta",
+    "Microsoft",
+    "Bloomberg",
+    "LinkedIn",
+    "Apple"
+  ],
+  "max-in-array": [
+    "Amazon",
+    "Apple"
+  ],
+  "array-reverse": [
+    "Amazon",
+    "Apple"
+  ],
+  "count-vowels": [
+    "Amazon",
+    "Apple"
+  ],
+  "fizzbuzz": [
+    "Amazon",
+    "Microsoft",
+    "Apple",
+    "Bloomberg"
+  ],
+  "gcd-two": [
+    "Apple",
+    "Amazon",
+    "Goldman Sachs"
+  ],
+  "fibonacci-nth": [
+    "Amazon",
+    "Google",
+    "Apple",
+    "Microsoft",
+    "Bloomberg"
+  ],
+  "prime-check": [
+    "Amazon",
+    "Microsoft",
+    "Adobe"
+  ],
+  "count-inversions": [
+    "Amazon",
+    "Google",
+    "Goldman Sachs",
+    "Bloomberg",
+    "Microsoft"
+  ],
+  "sort-and-median": [
+    "Bloomberg",
+    "Amazon",
+    "Goldman Sachs",
+    "Microsoft"
+  ],
+  "balanced-parens": [
+    "Google",
+    "Amazon",
+    "Meta",
+    "Microsoft",
+    "Apple",
+    "Bloomberg",
+    "LinkedIn"
+  ],
+  "binary-search": [
+    "Google",
+    "Amazon",
+    "Meta",
+    "Microsoft",
+    "Apple",
+    "Bloomberg",
+    "Oracle"
+  ],
+  "climb-stairs": [
+    "Amazon",
+    "Google",
+    "Apple",
+    "Adobe",
+    "Bloomberg"
+  ],
+  "bfs-grid-shortest": [
+    "Google",
+    "Amazon",
+    "Meta",
+    "Microsoft",
+    "Uber",
+    "ByteDance"
+  ],
+  "matrix-transpose": [
+    "Amazon",
+    "Microsoft"
+  ],
+  "valid-sudoku-row": [
+    "Amazon",
+    "Apple",
+    "Uber",
+    "Microsoft"
+  ],
+  "softmax": [
+    "Google",
+    "Meta",
+    "NVIDIA",
+    "OpenAI",
+    "Anthropic",
+    "Microsoft",
+    "Amazon"
+  ],
+  "relu-activation": [
+    "Google",
+    "Meta",
+    "NVIDIA",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "cosine-similarity": [
+    "Google",
+    "Meta",
+    "Amazon",
+    "Netflix",
+    "Spotify",
+    "Pinterest"
+  ],
+  "mean-squared-error": [
+    "Google",
+    "Meta",
+    "Amazon",
+    "Netflix",
+    "NVIDIA"
+  ],
+  "binary-cross-entropy": [
+    "Google",
+    "Meta",
+    "Amazon",
+    "NVIDIA",
+    "OpenAI"
+  ],
+  "accuracy-score": [
+    "Google",
+    "Meta",
+    "Amazon",
+    "Netflix",
+    "Microsoft"
+  ],
+  "matrix-vector-multiply": [
+    "Google",
+    "Meta",
+    "NVIDIA",
+    "Apple"
+  ],
+  "matmul": [
+    "Google",
+    "Meta",
+    "NVIDIA",
+    "Apple",
+    "Amazon"
+  ],
+  "linear-regression-1d": [
+    "Google",
+    "Meta",
+    "Amazon",
+    "Netflix",
+    "Two Sigma",
+    "Jane Street"
+  ],
+  "knn-classify": [
+    "Google",
+    "Meta",
+    "Amazon",
+    "Bloomberg"
+  ],
+  "kmeans-one-iter": [
+    "Google",
+    "Meta",
+    "Amazon",
+    "Netflix",
+    "Spotify"
+  ],
+  "mlp-forward": [
+    "Google",
+    "Meta",
+    "NVIDIA",
+    "OpenAI",
+    "Anthropic",
+    "DeepMind"
+  ],
+  "scaled-dot-product-attention": [
+    "Google",
+    "Meta",
+    "OpenAI",
+    "Anthropic",
+    "NVIDIA",
+    "DeepMind",
+    "Cohere"
+  ]
+}
